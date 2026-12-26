@@ -3,6 +3,7 @@
 use App\Http\Controllers\CvSubmissionController;
 use App\Http\Controllers\HomeController;
 use App\Http\Controllers\ManpowerRequestController;
+use App\Http\Controllers\RigInquiryController;
 use Illuminate\Support\Facades\Route;
 
 Route::get('/', HomeController::class)->name('home');
@@ -38,3 +39,14 @@ Route::view('/markets', 'pages.markets', ['site' => config('blackgold')])
 
 Route::view('/privacy-policy', 'pages.privacy', ['site' => config('blackgold')])
     ->name('privacy');
+
+Route::view('/rig-hub', 'pages.rig-hub', ['site' => config('blackgold'), 'hub' => config('bg-rig-hub')])
+    ->name('rig-hub');
+
+Route::post('/rig-hub/list-rig', [RigInquiryController::class, 'owner'])
+    ->middleware('throttle:10,1')
+    ->name('rig-hub.owner');
+
+Route::post('/rig-hub/charter', [RigInquiryController::class, 'charter'])
+    ->middleware('throttle:10,1')
+    ->name('rig-hub.charter');

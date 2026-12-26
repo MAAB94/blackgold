@@ -36,7 +36,7 @@
     @if($locale === 'ar')
         <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     @endif
-    <link rel="stylesheet" href="{{ asset('css/site.css') }}?v=11">
+    <link rel="stylesheet" href="{{ asset('css/site.css') }}?v=12">
     @foreach($locales as $code => $l)
         <link rel="alternate" hreflang="{{ $code }}" href="{{ url()->current() }}?lang={{ $code }}">
     @endforeach
@@ -89,6 +89,7 @@
                     </li>
                     <li><a href="{{ route('alliance') }}" @class(['is-active' => request()->routeIs('alliance')])>Alliance</a></li>
                     <li><a href="{{ route('markets') }}" @class(['is-active' => request()->routeIs('markets')])>Markets</a></li>
+                    <li><a href="{{ route('rig-hub') }}" @class(['is-active' => request()->routeIs('rig-hub')])>Rig Hub</a></li>
                     <li><a href="{{ $home }}#jobs">Careers</a></li>
                     <li><a href="#contact">Contact</a></li>
                 </ul>
@@ -156,6 +157,7 @@
                     <li><a href="{{ $home }}#jobs">Careers</a></li>
                     <li><a href="{{ $home }}#submit-cv">Submit CV</a></li>
                     <li><a href="{{ route('markets') }}">Markets</a></li>
+                    <li><a href="{{ route('rig-hub') }}">Rig Intelligence Hub</a></li>
                     <li><a href="{{ route('alliance') }}">New HSE Horizon Alliance</a></li>
                     <li><a href="{{ $home }}#faq">FAQ</a></li>
                 </ul>
@@ -199,7 +201,7 @@
         </button>
     </div>
 
-    <script src="{{ asset('js/site.js') }}?v=2" defer></script>
+    <script src="{{ asset('js/site.js') }}?v=3" defer></script>
     @stack('scripts')
     <span hidden id="i18n-found">found</span><span hidden id="i18n-nomatch">No match, ask us</span>
 </body>

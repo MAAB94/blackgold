@@ -15,6 +15,8 @@ $flags = [
     'EG' => '<svg viewBox="0 0 30 20"><rect width="30" height="6.67" fill="#CE1126"/><rect y="6.67" width="30" height="6.67" fill="#fff"/><rect y="13.33" width="30" height="6.67" fill="#000"/><path d="M15 7.6l1.6 1.2-.5 2.6H13.9l-.5-2.6z" fill="#C09300"/></svg>',
     'SD' => '<svg viewBox="0 0 30 20"><rect width="30" height="6.67" fill="#D21034"/><rect y="6.67" width="30" height="6.67" fill="#fff"/><rect y="13.33" width="30" height="6.67" fill="#000"/><polygon points="0,0 11,10 0,20" fill="#007229"/></svg>',
     'AE' => '<svg viewBox="0 0 30 20"><rect width="30" height="6.67" fill="#00732F"/><rect y="6.67" width="30" height="6.67" fill="#fff"/><rect y="13.33" width="30" height="6.67" fill="#000"/><rect width="7.5" height="20" fill="#FF0000"/></svg>',
+    'KW' => '<svg viewBox="0 0 30 20"><rect width="30" height="6.67" fill="#007A3D"/><rect y="6.67" width="30" height="6.67" fill="#fff"/><rect y="13.33" width="30" height="6.67" fill="#CE1126"/><polygon points="0,0 7.5,6.67 7.5,13.33 0,20" fill="#000"/></svg>',
+    'OM' => '<svg viewBox="0 0 30 20"><rect width="30" height="20" fill="#DB161B"/><rect x="8" width="22" height="6.67" fill="#fff"/><rect x="8" y="13.33" width="22" height="6.67" fill="#008000"/><path d="M2.4 2.2l3.2 3.2M5.6 2.2 2.4 5.4M4 1.6v5" stroke="#fff" stroke-width=".7" fill="none"/></svg>',
 ];
 $svg = $flags[strtoupper($code)] ?? '';
 @endphp

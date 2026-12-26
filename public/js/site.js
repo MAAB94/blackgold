@@ -259,3 +259,65 @@ document.querySelectorAll('[data-geo]').forEach(function (geo) {
         }
     });
 });
+
+// Rig Hub: filters, country table, rig cards and the two inquiry forms
+(() => {
+    const hub = document.querySelector('[data-rig-hub]');
+    const tabsBox = document.querySelector('[data-rig-tabs]');
+    if (!hub && !tabsBox) return;
+
+    const selects = [...document.querySelectorAll('[data-filter]')];
+    const cards = [...document.querySelectorAll('[data-rig]')];
+    const rows = [...document.querySelectorAll('[data-country-row]')];
+    const count = document.querySelector('[data-rig-count]');
+    const empty = document.querySelector('[data-rig-empty]');
+
+    const apply = () => {
+        const f = Object.fromEntries(selects.map(s => [s.dataset.filter, s.value]));
+        let shown = 0;
+        cards.forEach(c => {
+            const ok = Object.entries(f).every(([k, v]) => !v || c.dataset[k] === v);
+            c.hidden = !ok;
+            if (ok) shown++;
+        });
+        selects.forEach(s => s.classList.toggle('is-set', !!s.value));
+        rows.forEach(r => {
+            r.classList.toggle('is-picked', !!f.country && r.dataset.countryRow === f.country);
+            r.classList.toggle('is-dim', !!f.country && r.dataset.countryRow !== f.country);
+        });
+        if (count) count.textContent = shown;
+        if (empty) empty.hidden = shown > 0;
+    };
+    selects.forEach(s => s.addEventListener('change', apply));
+    document.querySelector('[data-filter-reset]')?.addEventListener('click', () => { selects.forEach(s => s.value = ''); apply(); });
+
+    // Clicking a country row (or its button) filters the rigs and scrolls to them
+    rows.forEach(r => r.addEventListener('click', () => {
+        const sel = selects.find(s => s.dataset.filter === 'country');
+        if (!sel) return;
+        sel.value = sel.value === r.dataset.countryRow ? '' : r.dataset.countryRow;
+        apply();
+        if (sel.value) document.getElementById('rigs')?.scrollIntoView({ behavior: 'smooth' });
+    }));
+    rows.forEach(r => { r.style.cursor = 'pointer'; });
+
+    // Inquiry tabs
+    const showTab = id => {
+        if (!tabsBox) return;
+        tabsBox.querySelectorAll('[role="tab"]').forEach(t => {
+            const on = t.getAttribute('aria-controls') === id;
+            t.setAttribute('aria-selected', String(on));
+            document.getElementById(t.getAttribute('aria-controls')).hidden = !on;
+        });
+    };
+    if (tabsBox) {
+        tabsBox.querySelectorAll('[role="tab"]').forEach(t => t.addEventListener('click', () => showTab(t.getAttribute('aria-controls'))));
+        const start = ['#list-rig', '#charter-rig'].includes(location.hash) ? location.hash.slice(1) : tabsBox.dataset.open;
+        showTab(start);
+    }
+    document.querySelectorAll('[data-rig-tab]').forEach(a => a.addEventListener('click', () => {
+        showTab(a.dataset.rigTab);
+        const ref = document.getElementById('charter_rig_ref');
+        if (a.dataset.rigRef && ref) ref.value = a.dataset.rigRef;
+    }));
+})();
