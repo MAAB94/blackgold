@@ -10,7 +10,7 @@ RUN composer dump-autoload --no-dev --optimize --no-scripts
 # No Node stage: the site's CSS/JS are plain files in public/.
 FROM php:8.4-apache
 
-RUN docker-php-ext-install opcache \
+RUN docker-php-ext-install opcache pdo_mysql \
     && a2enmod rewrite \
     && mv "$PHP_INI_DIR/php.ini-production" "$PHP_INI_DIR/php.ini"
 
@@ -35,7 +35,7 @@ RUN chmod +x /usr/local/bin/app-entrypoint \
     && php artisan package:discover --ansi \
     && chown -R www-data:www-data storage bootstrap/cache
 
-# Holds the SQLite database and uploaded CVs: mount persistent storage here.
+# Holds uploaded CVs (and the SQLite database, if used): mount persistent storage here.
 VOLUME /var/www/html/storage/app
 
 EXPOSE 80
