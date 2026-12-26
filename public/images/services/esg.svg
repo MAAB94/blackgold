@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#16161a"/><stop offset="1" stop-color="#0b0b0d"/></linearGradient>
+<radialGradient id="glow" cx=".5" cy=".5" r=".55"><stop offset="0" stop-color="#c9a227" stop-opacity=".16"/><stop offset="1" stop-color="#c9a227" stop-opacity="0"/></radialGradient>
+<pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#fff" fill-opacity=".06"/></pattern></defs>
+<rect width="1200" height="800" fill="url(#bg)"/><rect width="1200" height="800" fill="url(#dots)"/><rect width="1200" height="800" fill="url(#glow)"/>
+<circle cx="600" cy="400" r="255" fill="none" stroke="#c9a227" stroke-opacity=".18" stroke-width="1.5" stroke-dasharray="4 10"/>
+<circle cx="600" cy="400" r="330" fill="none" stroke="#fff" stroke-opacity=".05" stroke-width="1"/>
+<circle cx="600" cy="280" r="150" fill="#c9a227" fill-opacity=".16" stroke="#c9a227" stroke-opacity=".55" stroke-width="2"/>
+<circle cx="704" cy="460" r="150" fill="#ffffff" fill-opacity=".10" stroke="#c9a227" stroke-opacity=".55" stroke-width="2"/>
+<circle cx="496" cy="460" r="150" fill="#e2c25a" fill-opacity=".13" stroke="#c9a227" stroke-opacity=".55" stroke-width="2"/>
+<circle cx="600" cy="400" r="40" fill="#c9a227"/><path d="M586 400l9 9 19-19" fill="none" stroke="#0d0d0f" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="translate(562 149) scale(3.2)" fill="none" stroke="#e2c25a" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.5 19 2c1 2 2 4.2 2 8 0 5.5-4.8 10-10 10Z"/><path d="M2 21c0-3 1.9-5.4 5.1-6C9.5 14.5 12 13 13 12"/></g>
+<text x="600" y="264" text-anchor="middle" font-family="Poppins, Montserrat, Arial, sans-serif" font-size="40" font-weight="800" fill="#ffffff" letter-spacing="2">E</text>
+<g transform="translate(730 441) scale(3.2)" fill="none" stroke="#e2c25a" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"/></g>
+<text x="768" y="555" text-anchor="middle" font-family="Poppins, Montserrat, Arial, sans-serif" font-size="40" font-weight="800" fill="#ffffff" letter-spacing="2">S</text>
+<g transform="translate(393 441) scale(3.2)" fill="none" stroke="#e2c25a" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></g>
+<text x="432" y="555" text-anchor="middle" font-family="Poppins, Montserrat, Arial, sans-serif" font-size="40" font-weight="800" fill="#ffffff" letter-spacing="2">G</text>
+</svg>

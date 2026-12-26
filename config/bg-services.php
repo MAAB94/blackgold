@@ -389,6 +389,79 @@ return [
             ],
         ],
         [
+            'id' => 'esg',
+            'label' => 'ESG',
+            'icon' => 'leaf',
+            'image' => 'images/services/esg.svg',
+            'title' => 'Environmental, Social & Governance (ESG)',
+            'hook' => 'Responsible business is good business.',
+            'text' => 'We take our responsibilities to our people, our clients, the communities we work in and the environment seriously. This is how we approach ESG, and the standards we hold ourselves and our partners to.',
+            'points' => [
+                'No recruitment fees charged to workers',
+                'Fair, skills-based recruitment',
+                'HSE briefing for every candidate we deploy',
+                'No discrimination in recruitment or employment',
+                'Written contracts and careful data protection',
+                'ISO 14001 support for clients\' environmental goals',
+            ],
+            'outcome' => 'Safe, fairly treated people and partners you can trust.',
+            'details' => [
+                [
+                    'tab' => 'Environmental',
+                    'icon' => 'leaf',
+                    'sub' => '3 practices',
+                    'intro' => 'We support our clients\' environmental goals by helping them meet the standards they are held to.',
+                    'groups' => [
+                        ['title' => 'What we do', 'style' => 'list', 'items' => [
+                            'Help clients implement and audit ISO 14001 environmental management systems',
+                            'Promote responsible use of materials and consumables on our projects',
+                            'Manage drilling chemicals and waste, following HSE rules and manufacturer guidance',
+                        ]],
+                    ],
+                ],
+                [
+                    'tab' => 'Social',
+                    'icon' => 'users',
+                    'sub' => '5 commitments',
+                    'intro' => 'Our people are the foundation of our business. We are committed to fair, safe and respectful working conditions for everyone we recruit and deploy.',
+                    'groups' => [
+                        ['title' => 'Our commitments', 'style' => 'defs', 'items' => [
+                            ['No recruitment fees for workers', 'We do not charge candidates for jobs, visas, training or placement.'],
+                            ['Fair recruitment', 'Candidates are selected on skills, experience and certification, and receive clear information about their job, pay and conditions before deployment.'],
+                            ['Health and safety', 'We follow the client\'s HSE procedures and brief every candidate on site rules, including OHS culture and emergency response.'],
+                            ['Respect and diversity', 'We do not discriminate on the basis of race, religion, gender, nationality or disability in recruitment or employment.'],
+                            ['Training', 'We support candidates and clients with training and certification, including ASP, CSP and safety courses.'],
+                        ]],
+                    ],
+                ],
+                [
+                    'tab' => 'Governance',
+                    'icon' => 'shield',
+                    'sub' => '3 principles',
+                    'intro' => 'We run our business with honesty, transparency and accountability.',
+                    'groups' => [
+                        ['title' => 'How we work', 'style' => 'list', 'items' => [
+                            'Written contracts with clients, partners and candidates',
+                            'Data protection: we handle candidate and client information carefully, and share it only for the purpose agreed',
+                            'Fraud awareness: we verify client and employer details before sending candidates, and we report suspected fraud',
+                        ]],
+                    ],
+                ],
+                [
+                    'tab' => 'Partners & feedback',
+                    'icon' => 'handshake',
+                    'sub' => '2 areas',
+                    'intro' => 'Our standards extend to the people we work with, and we want to hear from you.',
+                    'groups' => [
+                        ['title' => 'Partners and reporting', 'style' => 'defs', 'items' => [
+                            ['Supplier and partner standards', 'We expect our partners and suppliers to follow the same standards on safety, fair treatment and ethical conduct.'],
+                            ['Questions or concerns', 'If you have questions about our ESG approach or want to report a concern, contact us at info@blackgoldconsultants.com.'],
+                        ]],
+                    ],
+                ],
+            ],
+        ],
+        [
             'id' => 'alliance',
             'label' => 'Alliance',
             'icon' => 'handshake',

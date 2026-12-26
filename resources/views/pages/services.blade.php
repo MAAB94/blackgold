@@ -1,7 +1,7 @@
 @extends('layouts.app')
 
 @section('title', 'Our Services: Oil & Gas and Construction Manpower, Training and ISO | Black Gold Consultants')
-@section('description', 'Offshore, drilling, production and construction manpower, mud logging, trade testing, mobilisation, ASP/CSP and HSE training, consultancy and ISO audit services from Black Gold Consultants.')
+@section('description', 'Offshore, drilling, production and construction manpower, mud logging, trade testing, mobilisation, ESG, ASP/CSP and HSE training, consultancy and ISO audit services from Black Gold Consultants.')
 
 @php
     // Index every service by id, then group them into four pillars.
@@ -15,8 +15,8 @@
          'ids' => ['mud-logging']],
         ['key' => 'train', 'name' => 'Train', 'icon' => 'cap', 'line' => 'Certify and upskill your people.',
          'ids' => ['asp-csp', 'hse-training']],
-        ['key' => 'assure', 'name' => 'Assure', 'icon' => 'award', 'line' => 'Systems, audits and specialist HSE support.',
-         'ids' => ['consultancy', 'audit-iso', 'alliance']],
+        ['key' => 'assure', 'name' => 'Assure', 'icon' => 'award', 'line' => 'Systems, audits, ESG and specialist HSE support.',
+         'ids' => ['consultancy', 'audit-iso', 'esg', 'alliance']],
     ];
     $n = 0;
     foreach ($pillars as &$p) {

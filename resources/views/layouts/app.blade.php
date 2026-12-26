@@ -36,7 +36,7 @@
     @if($locale === 'ar')
         <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     @endif
-    <link rel="stylesheet" href="{{ asset('css/site.css') }}?v=10">
+    <link rel="stylesheet" href="{{ asset('css/site.css') }}?v=11">
     @foreach($locales as $code => $l)
         <link rel="alternate" hreflang="{{ $code }}" href="{{ url()->current() }}?lang={{ $code }}">
     @endforeach
@@ -83,6 +83,7 @@
                             <li><a href="{{ route('training.asp-csp') }}">Training (ASP / CSP)</a></li>
                             <li><a href="{{ route('services') }}#consultancy">Consultancy</a></li>
                             <li><a href="{{ route('services') }}#audit-iso">Audit &amp; ISO</a></li>
+                            <li><a href="{{ route('services') }}#esg">ESG</a></li>
                             <li><a href="{{ route('alliance') }}">New HSE Horizon Alliance</a></li>
                         </ul>
                     </li>
@@ -148,6 +149,7 @@
                     <li><a href="{{ route('training.asp-csp') }}#courses">HSE &amp; ISO Courses</a></li>
                     <li><a href="{{ route('services') }}#consultancy">Consultancy</a></li>
                     <li><a href="{{ route('services') }}#audit-iso">Audit &amp; ISO</a></li>
+                    <li><a href="{{ route('services') }}#esg">ESG</a></li>
                 </ul>
                 <h3 class="footer__h3-gap">Quick links</h3>
                 <ul>

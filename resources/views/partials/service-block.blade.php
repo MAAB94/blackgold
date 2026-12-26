@@ -35,7 +35,7 @@
         </div>
     </div>
     @if(!empty($s['details']))
-        <div class="svc-detail @if(count($s['details']) > 3) svc-detail--many @endif" data-svc-tabs>
+        <div class="svc-detail @if(count($s['details']) > 3) svc-detail--many @endif" style="--tabs: {{ count($s['details']) }}" data-svc-tabs>
             <div class="svc-detail__tabs" role="tablist" aria-label="{{ $s['title'] }} scope">
                 @foreach($s['details'] as $ti => $d)
                     <button type="button" role="tab" id="{{ $s['id'] }}-tab-{{ $ti }}" aria-controls="{{ $s['id'] }}-panel-{{ $ti }}" aria-selected="{{ $ti === 0 ? 'true' : 'false' }}">
