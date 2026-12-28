@@ -17,7 +17,7 @@ $paths = [
     'clock' => '<circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/>',
     'calendar' => '<rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/>',
     'wave' => '<path d="M2 6c2-2 4-2 6 0s4 2 6 0 4-2 6 0M2 12c2-2 4-2 6 0s4 2 6 0 4-2 6 0M2 18c2-2 4-2 6 0s4 2 6 0 4-2 6 0"/>',
-    'rig' => '<path d="M12 2 6 22M12 2l6 20M8 15h8M9.5 9h5M4 22h16"/>',
+    'rig' => '<path d="M9.5 2h5M10 2 7 19M14 2l3 17"/><path d="M8.9 8h6.2M8 13.5h8M8.9 8l7.1 5.5M15.1 8 8 13.5"/><path d="M3 19h18v3H3z"/><path d="M12 2v6"/>',
     'factory' => '<path d="M2 20V9l6 4V9l6 4V4h4l2 16z"/><path d="M2 20h20"/>',
     'crane' => '<path d="M6 22V4h2v18M3 22h8M7 4l14 3M7 4 3 7M18 7v6M16 13h4v3h-4z"/>',
     'search' => '<circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/>',

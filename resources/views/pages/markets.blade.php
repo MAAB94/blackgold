@@ -1,7 +1,7 @@
 @extends('layouts.app')
 
 @section('title', 'Markets & Global Presence | Black Gold Consultants')
-@section('description', 'Black Gold Consultants supplies oil, gas and construction manpower from its head office in Qatar and office in Pakistan, with field presence across Europe, the Middle East, Africa and the USA and alliance partners in Saudi Arabia and Canada.')
+@section('description', 'Black Gold Consultants plans and delivers oil, gas and construction crews from its head office in Doha, with sourcing and training corridors, partner-enabled field presence across Europe, the Middle East, Africa and the USA, and alliance support in Saudi Arabia and Canada.')
 
 @section('content')
 {{-- HERO + MAP --}}
@@ -15,7 +15,7 @@
                 </nav>
                 <p class="eyebrow">Markets</p>
                 <h1>One team, <span class="gold">four continents</span></h1>
-                <p class="hero__lead">From our head office in Doha we plan and deliver crews for oil, gas and construction projects, with sourcing and training in Islamabad, field presence across Europe, the Middle East, Africa and the USA, and alliance partners in Saudi Arabia and Canada.</p>
+                <p class="hero__lead">From our head office in Doha, we plan and deliver crews for oil, gas and construction projects, supported by sourcing and training corridors out of Islamabad, partner-enabled field presence across Europe, the Middle East, Africa and the USA, and strategic alliance support in Saudi Arabia and Canada.</p>
             </div>
             @include('partials.presence-stats')
         </div>
@@ -29,7 +29,7 @@
         <div class="section__head">
             <p class="eyebrow">Country by country</p>
             <h2 class="section__title">What we deliver in each market</h2>
-            <p class="section__sub">Every deployment is coordinated from Doha, while candidates are sourced, trade tested and documented in Pakistan before they fly.</p>
+            <p class="section__sub">Every deployment is coordinated from Doha, while candidates are sourced, trade tested and documented across our sourcing corridors before they fly.</p>
         </div>
         <div class="geo-markets__grid">
             @foreach($site['presence'] as $p)
@@ -68,6 +68,7 @@
                 </article>
             @endforeach
         </div>
+        @include('partials.corridor-note')
     </div>
 </section>
 
@@ -76,7 +77,7 @@
     <div class="container cta__inner">
         <div>
             <h2>Working in a new country?</h2>
-            <p>Tell us where the project is and what trades you need. We will plan the sourcing, visas and mobilisation.</p>
+            <p>Tell us where the project is and what trades you need. We will coordinate sourcing, visa processing and mobilisation through approved corridors and client terms.</p>
         </div>
         <div class="cta__actions">
             <a href="{{ route('home') }}#request-manpower" class="btn btn--dark">Request Manpower</a>

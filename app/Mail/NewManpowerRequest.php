@@ -39,6 +39,7 @@ class NewManpowerRequest extends Mailable
                 'Phone / WhatsApp' => $r->phone,
                 'Project country' => $r->country,
                 'Industry' => $r->industry,
+                'Service scope' => $r->service_scope ? implode(', ', $r->service_scope) : null,
                 'Positions / trades' => $r->positions,
                 'Total headcount' => $r->headcount,
                 'Required start date' => $r->start_date?->format('d M Y'),

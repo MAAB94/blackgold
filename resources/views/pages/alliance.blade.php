@@ -43,13 +43,13 @@
         <div>
             <p class="eyebrow">Alliance overview</p>
             <h2 class="section__title">People and safety, delivered together</h2>
-            <p>Black Gold Consultants sources, screens and mobilises skilled oil and gas personnel from Pakistan for operators and contractors in Qatar, Iraq, Libya and across the Gulf. New HSE Horizon brings process-safety engineering, barrier management and HSE management systems to high-hazard operations.</p>
+            <p>Black Gold Consultants sources, screens and mobilises skilled oil and gas personnel across our international talent corridors for operators and contractors in Qatar, Iraq, Libya and across the Gulf. New HSE Horizon brings process-safety engineering, barrier management and HSE management systems to high-hazard operations.</p>
             <p>Through this alliance, clients no longer have to manage a recruiter and a safety consultant separately. One coordinated team delivers verified crews and the safety systems that protect them, with a single point of contact from request to mobilisation.</p>
         </div>
         <aside class="why xa-partner-intro">
             <span class="xa-partner-intro__logo"><img src="{{ asset('images/new-hse-horizon-logo.png') }}" alt="New HSE Horizon logo"></span>
             <h3>Who is New HSE Horizon?</h3>
-            <p>An HSE and process-safety consultancy with offices in Canada and Qatar. Its specialists support high-hazard operators with HAZOP facilitation, barrier management, major accident hazard (MAH) assurance and ISO-certified management systems.</p>
+            <p>An HSE and process-safety consultancy with offices in Canada and Qatar. Its specialists support high-hazard operators with HAZOP facilitation, barrier management, major accident hazard (MAH) assurance, and management systems prepared for certification by recognised third-party bodies.</p>
             <a href="https://newhsehorizon.com" class="link-arrow" target="_blank" rel="noopener">Visit New HSE Horizon <x-icon name="arrow"/></a>
         </aside>
     </div>
@@ -76,12 +76,12 @@
             <article class="card card--service">
                 <span class="xa-num">03</span>
                 <h3>Global reach, regional depth</h3>
-                <p>Talent sourced from Pakistan and international pools, backed by offices in Pakistan, Qatar, Italy and Canada and hands-on Gulf experience.</p>
+                <p>Talent sourced across our international talent corridors, backed by offices in Qatar and Pakistan, New HSE Horizon's offices in Canada and Qatar, partner corridors including Italy, and hands-on Gulf experience.</p>
             </article>
             <article class="card card--service">
                 <span class="xa-num">04</span>
                 <h3>Training &amp; certification pathway</h3>
-                <p>ASP / CSP exam preparation, HSE and ISO courses that keep personnel certified and help supervisors grow into safety leadership roles.</p>
+                <p>ASP / CSP exam preparation, HSE and ISO courses delivered as preparatory or partner-enabled pathways, with final certifications issued by recognised awarding and third-party bodies.</p>
             </article>
         </div>
     </div>
@@ -107,29 +107,29 @@
             <article class="ally__partner ally__partner--bg">
                 <div class="ally__brand">
                     <span class="ally__mark"><img src="{{ asset('images/favicon.png') }}" alt="Black Gold Consultants logo" width="56" height="56"></span>
-                    <div><strong>Black Gold Consultants</strong><small>Pakistan &middot; Qatar &middot; Italy</small></div>
+                    <div><strong>Black Gold Consultants</strong><small>Offices: Qatar &middot; Pakistan</small></div>
                 </div>
                 <p class="ally__role">Manpower &amp; training</p>
                 <ul>
                     <li><x-icon name="users"/> Recruitment of skilled oil &amp; gas and construction crews</li>
                     <li><x-icon name="search"/> Sourcing from a growing database of drilling, workover and marine personnel</li>
                     <li><x-icon name="clipboard"/> Interviews, document checks and trade testing</li>
-                    <li><x-icon name="plane"/> Medicals, visas and mobilisation</li>
-                    <li><x-icon name="cap"/> ASP / CSP preparation, HSE and ISO training</li>
+                    <li><x-icon name="plane"/> Medicals, visas and mobilisation, with zero recruitment fees to workers</li>
+                    <li><x-icon name="cap"/> ASP / CSP preparation, HSE and ISO training (preparatory; certificates issued by awarding bodies)</li>
                 </ul>
             </article>
             <article class="ally__partner ally__partner--nhh">
                 <div class="ally__brand">
                     <span class="ally__mark"><img src="{{ asset('images/new-hse-horizon-logo.png') }}" alt="New HSE Horizon logo" width="72" height="55"></span>
-                    <div><strong>New HSE Horizon</strong><small>Canada &middot; Qatar</small></div>
+                    <div><strong>New HSE Horizon</strong><small>Offices: Canada &middot; Qatar</small></div>
                 </div>
                 <p class="ally__role">Process safety &amp; HSE systems</p>
                 <ul>
                     <li><x-icon name="shield"/> HSE and process-safety expertise for high-hazard sites</li>
                     <li><x-icon name="check"/> Competency verification of HSE-critical roles</li>
-                    <li><x-icon name="globe"/> Qatar and Gulf regulatory compliance</li>
+                    <li><x-icon name="globe"/> Qatar and Gulf regulatory compliance, per operator approval and local law</li>
                     <li><x-icon name="search"/> HAZOP facilitation, barrier management and MAH assurance</li>
-                    <li><x-icon name="award"/> ISO-certified HSE management systems</li>
+                    <li><x-icon name="award"/> HSE management systems ready for certification by recognised third-party bodies</li>
                 </ul>
             </article>
         </div>

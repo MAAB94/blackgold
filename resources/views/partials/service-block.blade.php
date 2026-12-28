@@ -27,7 +27,7 @@
         <div class="svc__actions">
             <a href="{{ $waUrl }}" class="btn btn--gold btn--sm" target="_blank" rel="noopener">Discuss this service <x-icon name="arrow"/></a>
             @if(!empty($s['manpower']))
-                <a href="{{ route('home') }}#request-manpower" class="btn btn--outline btn--sm">Request this manpower</a>
+                <a href="{{ route('home') }}#request-manpower" class="btn btn--outline btn--sm">{{ $s['cta_label'] ?? 'Request this manpower' }}</a>
             @endif
             @isset($s['link'])
                 <a href="{{ route($s['link']['route']) }}{{ $s['link']['anchor'] ?? '' }}" class="btn btn--outline btn--sm">{{ $s['link']['label'] }}</a>

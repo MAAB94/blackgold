@@ -1293,3 +1293,56 @@ a[href^="tel:"] { direction: ltr; unicode-bidi: isolate; display: inline-block; 
     .rig-filter { flex-basis: 100%; }
     .rig-filters__reset { width: 100%; }
 }
+
+/* ===== Proofreading round (Dec 2026) ===== */
+.cards--3 { grid-template-columns: repeat(3, 1fr); }
+@media (max-width: 1080px) { .cards--3 { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 600px) { .cards--3 { grid-template-columns: 1fr; } }
+.card--link { display: flex; flex-direction: column; color: inherit; }
+.card--link .link-arrow { margin-top: auto; font-size: .9rem; opacity: .85; transition: gap .2s, opacity .2s; }
+.card--link:hover .link-arrow { opacity: 1; gap: 12px; }
+.strip__grid > a { display: flex; gap: 12px; align-items: center; font-size: .9rem; color: inherit; }
+.strip__grid > a:hover strong { text-decoration: underline; text-underline-offset: 3px; }
+.slide-caption__link { display: inline-flex; align-items: center; gap: 8px; color: var(--gold-light); font-weight: 600; margin-top: -6px; }
+.slide-caption__link:hover { color: var(--white); }
+.empty--jobs p { margin-bottom: 14px; }
+.pills { list-style: none; padding: 0; margin: 0 0 14px; display: flex; flex-wrap: wrap; gap: 8px; }
+.pills li { font-size: .82rem; font-weight: 600; padding: 6px 12px; border-radius: 999px; background: var(--white); border: 1px solid var(--line); color: var(--ink); }
+.empty__note { display: flex; align-items: center; gap: 8px; font-size: .85rem; color: var(--muted); margin: 0 !important; }
+.empty__note .icon { color: var(--gold-dark); }
+.rig-services legend small { font-weight: 400; color: var(--muted); }
+.rig-services__grid--3 { grid-template-columns: repeat(3, 1fr); }
+@media (max-width: 860px) { .rig-services__grid--3 { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 600px) { .rig-services__grid--3 { grid-template-columns: 1fr; } }
+.alert__ref { display: block; margin-top: 6px; }
+#get-started, #request-manpower, #submit-cv, #list-rig, #charter-rig, #desk { scroll-margin-top: 110px; }
+.nav__cta.is-current { box-shadow: 0 0 0 3px rgba(201,162,39,.35); }
+@media (min-width: 1081px) {
+    .geo-markets__grid { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+    .geo-markets__grid > * { grid-column: span 2; }
+    .geo-markets__grid > :nth-last-child(2):nth-child(3n+1) { grid-column: 2 / span 2; }
+    .geo-markets__grid > :last-child:nth-child(3n+1) { grid-column: 3 / span 2; }
+}
+.cta .btn--light { border-color: var(--black); box-shadow: 0 4px 14px rgba(0,0,0,.12); }
+.geo-market .link-arrow { color: var(--gold-dark); font-weight: 700; }
+@media (min-width: 1081px) { .mp-roles { grid-template-columns: repeat(3, 1fr); } }
+.mp-chain li { cursor: default; }
+.mp-chain li.is-active .mp-chain__icon { background: var(--gold); color: var(--black); box-shadow: 0 0 0 6px rgba(201,162,39,.2); transform: scale(1.06); }
+.mp-chain li.is-active strong { color: var(--gold-light); }
+.mp-chain__icon { transition: background .25s, color .25s, box-shadow .25s, transform .25s; }
+.svc-pills li { border-color: #d3cbb4; color: var(--ink); background: #f3efe4; font-weight: 600; }
+.roles--3 { grid-template-columns: repeat(3, 1fr); }
+@media (max-width: 1080px) { .roles--3 { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 600px) { .roles--3 { grid-template-columns: 1fr; } }
+.role__note { font-size: .82rem; color: var(--muted); margin: 10px 0 0; }
+.note--center { text-align: center; max-width: 820px; margin: 22px auto 0; }
+.note a, .section--dark .section__sub a { color: var(--gold-dark); text-decoration: underline; text-underline-offset: 2px; }
+.section--dark .section__sub a, .note--dark a { color: var(--gold-light); }
+.ally__brand small { color: #55555e; }
+.corridor-note { display: grid; grid-template-columns: auto 1fr auto; gap: 20px; align-items: center; margin-top: 36px; padding: 26px 28px; background: var(--white); border: 1px solid var(--line); border-inline-start: 4px solid var(--gold); border-radius: 16px; box-shadow: var(--shadow); }
+.corridor-note__icon { width: 52px; height: 52px; border-radius: 14px; display: grid; place-items: center; background: var(--ink); color: var(--gold); font-size: 1.3rem; }
+.corridor-note h3 { font-size: 1.15rem; margin-bottom: 6px; }
+.corridor-note p { margin: 0 0 6px; font-size: .94rem; }
+.corridor-note__scope { color: var(--muted); font-size: .86rem !important; }
+.corridor-note .link-arrow { white-space: nowrap; }
+@media (max-width: 860px) { .corridor-note { grid-template-columns: 1fr; } }

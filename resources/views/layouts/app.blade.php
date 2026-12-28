@@ -36,7 +36,7 @@
     @if($locale === 'ar')
         <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     @endif
-    <link rel="stylesheet" href="{{ asset('css/site.css') }}?v=12">
+    <link rel="stylesheet" href="{{ asset('css/site.css') }}?v=13">
     @foreach($locales as $code => $l)
         <link rel="alternate" hreflang="{{ $code }}" href="{{ url()->current() }}?lang={{ $code }}">
     @endforeach
@@ -83,6 +83,7 @@
                             <li><a href="{{ route('training.asp-csp') }}">Training (ASP / CSP)</a></li>
                             <li><a href="{{ route('services') }}#consultancy">Consultancy</a></li>
                             <li><a href="{{ route('services') }}#audit-iso">Audit &amp; ISO</a></li>
+                            <li><a href="{{ route('services') }}#equipment-inspection">Inspection &amp; Certification</a></li>
                             <li><a href="{{ route('services') }}#esg">ESG</a></li>
                             <li><a href="{{ route('alliance') }}">New HSE Horizon Alliance</a></li>
                         </ul>
@@ -128,7 +129,7 @@
                         <span class="brand__text">Black Gold<small>Consultants</small></span>
                     @endif
                 </a>
-                <p class="footer__about">{{ $site['tagline'] }}. Serving employers in Qatar, Iraq, Libya and across the Gulf with skilled manpower from Pakistan.</p>
+                <p class="footer__about">Oil &amp; Gas and Construction Manpower, Training, and ISO Consultancy. Supporting employers across Qatar, Iraq, the Gulf and partner corridors with vetted talent from international pools and regional associates.</p>
                 @if($site['licence'])
                     <p class="footer__licence">OEP Licence No. {{ $site['licence'] }}</p>
                 @endif
@@ -201,7 +202,7 @@
         </button>
     </div>
 
-    <script src="{{ asset('js/site.js') }}?v=3" defer></script>
+    <script src="{{ asset('js/site.js') }}?v=4" defer></script>
     @stack('scripts')
     <span hidden id="i18n-found">found</span><span hidden id="i18n-nomatch">No match, ask us</span>
 </body>

@@ -25,12 +25,13 @@ class CvSubmissionController extends Controller
             'trade' => ['required', 'string', 'max:120'],
             'experience_years' => ['nullable', 'integer', 'min:0', 'max:50'],
             'preferred_country' => ['nullable', 'string', 'max:60'],
-            'cv' => ['required', 'file', 'mimes:pdf,doc,docx', 'max:5120'],
+            'availability' => ['nullable', 'string', 'max:120'],
+            'cv' => ['required', 'file', 'mimes:pdf,doc,docx', 'max:10240'],
             'consent' => ['accepted'],
             'consent_share' => ['accepted'],
         ], [
             'cv.mimes' => 'Please upload your CV as a PDF or Word file.',
-            'cv.max' => 'Your CV must be 5 MB or smaller.',
+            'cv.max' => 'Your CV must be 10 MB or smaller. Please compress the PDF or upload your CV and key certificates only.',
             'consent.accepted' => 'We need your consent before we can process your application.',
             'consent_share.accepted' => 'We need your consent to share your CV with employers.',
         ]);
@@ -58,6 +59,7 @@ class CvSubmissionController extends Controller
         }
 
         return redirect()->to(route('home').'#submit-cv')
+            ->with('cv_ref', 'CV #'.$submission->id)
             ->with('cv_success', 'Thank you. Your CV has been received. Our recruiters will contact you if your profile matches an opening.');
     }
 }

@@ -321,3 +321,43 @@ document.querySelectorAll('[data-geo]').forEach(function (geo) {
         if (a.dataset.rigRef && ref) ref.value = a.dataset.rigRef;
     }));
 })();
+
+// File inputs with a size limit: warn before upload
+document.querySelectorAll('input[type="file"][data-max-mb]').forEach(input => {
+    const err = input.parentElement.querySelector('[data-size-error]');
+    input.addEventListener('change', () => {
+        const tooBig = input.files[0] && input.files[0].size > input.dataset.maxMb * 1024 * 1024;
+        input.setCustomValidity(tooBig ? 'too-big' : '');
+        if (err) err.hidden = !tooBig;
+        input.closest('.field')?.classList.toggle('is-invalid', tooBig);
+        if (tooBig) input.value = '';
+    });
+});
+
+// Header CTAs show which form tab is open
+(() => {
+    const ctas = document.querySelectorAll('.nav__cta');
+    const sync = () => ctas.forEach(a => {
+        const id = (a.getAttribute('href') || '').split('#')[1];
+        const tab = id && document.querySelector(`[role="tab"][aria-controls="${id}"]`);
+        a.classList.toggle('is-current', !!tab && tab.getAttribute('aria-selected') === 'true');
+    });
+    document.querySelectorAll('[data-tabs] [role="tab"]').forEach(t => new MutationObserver(sync).observe(t, { attributes: true, attributeFilter: ['aria-selected'] }));
+    sync();
+})();
+
+// Manpower page: highlight one value-chain stage at a time (hover picks one)
+(() => {
+    const items = [...document.querySelectorAll('.mp-chain li')];
+    if (!items.length) return;
+    let i = 0, paused = false;
+    const set = n => items.forEach((li, k) => li.classList.toggle('is-active', k === n));
+    set(0);
+    items.forEach((li, k) => {
+        li.addEventListener('mouseenter', () => { paused = true; i = k; set(k); });
+        li.addEventListener('mouseleave', () => { paused = false; });
+    });
+    if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        setInterval(() => { if (!paused) { i = (i + 1) % items.length; set(i); } }, 2600);
+    }
+})();

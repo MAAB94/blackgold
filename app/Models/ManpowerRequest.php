@@ -8,12 +8,12 @@ class ManpowerRequest extends Model
 {
     protected $fillable = [
         'company_name', 'contact_person', 'email', 'phone', 'country',
-        'industry', 'positions', 'headcount', 'start_date', 'message',
+        'industry', 'service_scope', 'positions', 'headcount', 'start_date', 'message',
         'consent', 'consent_at', 'consent_ip', 'consent_version',
     ];
 
     protected function casts(): array
     {
-        return ['start_date' => 'date', 'consent' => 'boolean', 'consent_at' => 'datetime'];
+        return ['service_scope' => 'array', 'start_date' => 'date', 'consent' => 'boolean', 'consent_at' => 'datetime'];
     }
 }

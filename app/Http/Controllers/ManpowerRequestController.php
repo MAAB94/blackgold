@@ -25,6 +25,8 @@ class ManpowerRequestController extends Controller
             'phone' => ['required', 'string', 'max:30'],
             'country' => ['required', 'string', 'max:60'],
             'industry' => ['nullable', 'string', 'max:60'],
+            'service_scope' => ['nullable', 'array'],
+            'service_scope.*' => [\Illuminate\Validation\Rule::in(config('blackgold.service_scopes'))],
             'positions' => ['required', 'string', 'max:255'],
             'headcount' => ['nullable', 'integer', 'min:1', 'max:5000'],
             'start_date' => ['nullable', 'date', 'after_or_equal:today'],
@@ -52,6 +54,7 @@ class ManpowerRequestController extends Controller
         }
 
         return redirect()->to(route('home').'#request-manpower')
+            ->with('manpower_ref', 'Request #'.$manpowerRequest->id)
             ->with('manpower_success', 'Thank you. Your manpower request has been received and our team will contact you within one working day.');
     }
 }

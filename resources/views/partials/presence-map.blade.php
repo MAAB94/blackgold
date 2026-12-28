@@ -11,7 +11,7 @@
     $types = [
         'hq' => 'Head office',
         'office' => 'Office',
-        'field' => 'Field presence',
+        'field' => 'Partner corridor',
         'partner' => 'Alliance partners',
     ];
     $labelPos = [

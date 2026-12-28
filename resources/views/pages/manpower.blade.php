@@ -19,17 +19,17 @@
             <span aria-hidden="true">/</span> <span>Manpower Recruitment</span>
         </nav>
         <p class="eyebrow">Manpower Recruitment</p>
-        <h1>Global manpower solutions for <span class="gold">drilling, workover &amp; production</span></h1>
-        <p class="hero__lead">Onshore and offshore operations, from a single specialist to a complete team of expert professionals.</p>
+        <h1>Global manpower solutions for <span class="gold">drilling, energy, construction, production &amp; technical trades</span></h1>
+        <p class="hero__lead">Onshore, offshore and corridor crews, from single specialists to complete teams, across workover, industrial projects and multi-sector technical trades.</p>
         <div class="hero__actions">
             <a href="{{ route('home') }}#request-manpower" class="btn btn--gold">Request Manpower <x-icon name="arrow"/></a>
             <a href="{{ route('home') }}#submit-cv" class="btn btn--ghost">Apply for a Job</a>
         </div>
         <dl class="mp-stats">
-            <div><dt>{{ $coreCount }}</dt><dd>Rig &amp; marine positions</dd></div>
+            <div><dt>{{ $coreCount }}</dt><dd>Oil &amp; gas positions</dd></div>
             <div><dt>{{ $otherCount }}</dt><dd>Trades in other sectors</dd></div>
             <div><dt>{{ count($mp['sectors']) }}</dt><dd>Oil &amp; gas segments</dd></div>
-            <div><dt>{{ count($site['markets']) }}</dt><dd>Active markets</dd></div>
+            <div><dt>{{ count($site['markets']) }}</dt><dd>Active corridors</dd></div>
         </dl>
     </div>
 </section>
@@ -40,8 +40,8 @@
         <div>
             <p class="eyebrow">Who we are</p>
             <h2 class="section__title">A specialised candidate database, backed by field experience</h2>
-            <p>With a truly specialised candidate database, we have the capacity to deliver global rig manpower solutions for drilling, workover, production, onshore and offshore operations, from individual specialists through to complete teams of expert professionals.</p>
-            <p>Our years of experience give us an in-depth understanding of the oil and gas industry. That knowledge is backed by relationships in the field and a powerful candidate database, so we can deliver global recruitment solutions for drilling, workover and marine operations.</p>
+            <p>With a truly specialised candidate database, we have the capacity to deliver global manpower solutions for drilling, workover, production, onshore and offshore operations, from individual specialists through to complete teams of expert professionals.</p>
+            <p>Our years of experience give us an in-depth understanding of the oil and gas industry. That knowledge is backed by relationships in the field and a powerful candidate database, so we can deliver global recruitment solutions for drilling, workover and marine operations, as well as construction and multi-sector technical trades.</p>
             <ul class="mp-ticks">
                 <li><x-icon name="users"/> Individuals or full crews</li>
                 <li><x-icon name="search"/> Screened &amp; trade-tested</li>
@@ -94,7 +94,7 @@
             <div>
                 <p class="eyebrow">How we serve</p>
                 <h2 class="section__title">Positions we recruit for</h2>
-                <p class="section__sub">Leadership, drill floor, marine and maintenance roles for onshore and offshore rigs.</p>
+                <p class="section__sub">Leadership, drill floor, marine, maintenance, well services and inspection roles for onshore and offshore rigs.</p>
             </div>
             <label class="mp-search">
                 <x-icon name="search"/>
@@ -152,10 +152,11 @@
                             <li data-role-item><x-icon name="check"/> {{ $t }}</li>
                         @endforeach
                     </ul>
-                    <a href="{{ route('home') }}#request-manpower" class="btn btn--gold btn--sm">Request {{ strtolower($o['title']) }} staff <x-icon name="arrow"/></a>
+                    <a href="{{ route('home') }}#request-manpower" class="btn btn--gold btn--sm">{{ $o['cta'] }} <x-icon name="arrow"/></a>
                 </div>
             @endforeach
         </div>
+        @include('partials.corridor-note')
     </div>
 </section>
 

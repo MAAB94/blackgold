@@ -9,7 +9,7 @@ class CvSubmission extends Model
 {
     protected $fillable = [
         'job_opening_id', 'full_name', 'email', 'phone', 'trade',
-        'experience_years', 'preferred_country', 'cv_path', 'consent',
+        'experience_years', 'preferred_country', 'availability', 'cv_path', 'consent',
         'consent_share', 'consent_at', 'consent_ip', 'consent_version',
     ];
 

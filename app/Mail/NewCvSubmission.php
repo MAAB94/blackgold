@@ -41,6 +41,7 @@ class NewCvSubmission extends Mailable
                 'Trade / position' => $s->trade,
                 'Years of experience' => $s->experience_years,
                 'Preferred country' => $s->preferred_country,
+                'Current country / availability' => $s->availability,
                 'Applied for job' => $s->jobOpening?->title,
                 'Consent to process data' => $s->consent ? 'Yes' : 'No',
                 'Consent to share CV with employers' => $s->consent_share ? 'Yes' : 'No',

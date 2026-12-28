@@ -1,7 +1,7 @@
 @extends('layouts.app')
 
 @section('title', 'Our Services: Oil & Gas and Construction Manpower, Training and ISO | Black Gold Consultants')
-@section('description', 'Offshore, drilling, production and construction manpower, mud logging, trade testing, mobilisation, ESG, ASP/CSP and HSE training, consultancy and ISO audit services from Black Gold Consultants.')
+@section('description', 'Offshore, drilling, production and construction manpower, mud logging, wireline and drilling fluids, trade testing, mobilisation, ASP/CSP and HSE training, consultancy, ISO audits, third-party certification, NDT inspection and ESG from Black Gold Consultants.')
 
 @php
     // Index every service by id, then group them into four pillars.
@@ -11,12 +11,12 @@
          'ids' => ['offshore', 'drilling', 'production', 'construction']],
         ['key' => 'deploy', 'name' => 'Deploy', 'icon' => 'plane', 'line' => 'Tested, documented and on site when you need them.',
          'ids' => ['screening', 'mobilisation']],
-        ['key' => 'wellsite', 'name' => 'Wellsite', 'icon' => 'rig', 'line' => 'Mud logging and wellsite geology at the rig.',
-         'ids' => ['mud-logging']],
+        ['key' => 'wellsite', 'name' => 'Wellsite', 'icon' => 'rig', 'line' => 'Mud logging, wireline and drilling fluids at the rig.',
+         'ids' => ['mud-logging', 'wireline', 'drilling-fluids']],
         ['key' => 'train', 'name' => 'Train', 'icon' => 'cap', 'line' => 'Certify and upskill your people.',
          'ids' => ['asp-csp', 'hse-training']],
-        ['key' => 'assure', 'name' => 'Assure', 'icon' => 'award', 'line' => 'Systems, audits, ESG and specialist HSE support.',
-         'ids' => ['consultancy', 'audit-iso', 'esg', 'alliance']],
+        ['key' => 'assure', 'name' => 'Assure', 'icon' => 'award', 'line' => 'Systems, audits, certification, inspection, ESG and specialist HSE support.',
+         'ids' => ['consultancy', 'audit-iso', 'third-party', 'equipment-inspection', 'europe-technical', 'esg', 'alliance']],
     ];
     $n = 0;
     foreach ($pillars as &$p) {
@@ -116,7 +116,7 @@
         @foreach($pillars as $p)
             <a href="#pillar-{{ $p['key'] }}" data-pillar="{{ $p['key'] }}"><x-icon :name="$p['icon']"/> {{ $p['name'] }}</a>
         @endforeach
-        <a href="{{ route('home') }}#request-manpower" class="svc-jump__cta">Request Manpower</a>
+        <a href="{{ route('home') }}#request-manpower" class="svc-jump__cta">Request Technical Quote</a>
     </div>
 </nav>
 
