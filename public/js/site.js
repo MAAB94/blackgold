@@ -109,6 +109,8 @@
         i = (n + bgs.length) % bgs.length;
         bgs.forEach((el, k) => el.classList.toggle('is-active', k === i));
         caps.forEach((el, k) => { el.classList.toggle('is-active', k === i); el.setAttribute('aria-hidden', k === i ? 'false' : 'true'); });
+        const set = (caps[i] && caps[i].dataset.actions) || 'default';
+        root.querySelectorAll('[data-actions]').forEach(g => { g.hidden = g.dataset.actions !== set; });
         dots.forEach((el, k) => {
             el.classList.remove('is-active');
             el.classList.toggle('is-done', k < i);

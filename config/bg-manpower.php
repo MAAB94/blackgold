@@ -19,12 +19,12 @@ return [
 
     // Facility types we staff
     'facilities' => [
-        ['image' => 'images/slider/slide-1-offshore.jpg', 'icon' => 'rig', 'title' => 'Offshore platform facilities',
+        ['image' => 'images/slider/slide-1-offshore.jpg', 'icon' => 'wave', 'title' => 'Offshore platform facilities',
          'text' => 'Manpower for international offshore drilling operations.'],
-        ['image' => 'images/slider/slide-2-drilling.jpg', 'icon' => 'wave', 'title' => 'Subsea & floating facilities',
-         'text' => 'Manpower for operators, explorers, EPCs and offshore service providers across the whole project lifecycle.'],
-        ['image' => 'images/slider/slide-3-production.jpg', 'icon' => 'crane', 'title' => 'Onshore oil & gas operations',
-         'text' => 'Manpower for international onshore drilling and maintenance operations.'],
+        ['image' => 'images/slider/slide-2-drilling.jpg', 'icon' => 'globe', 'title' => 'Subsea & floating facilities',
+         'text' => 'Manpower for operators, explorers, EPCs, and offshore service providers across the whole project lifecycle.'],
+        ['image' => 'images/slider/slide-3-production.jpg', 'icon' => 'rig', 'title' => 'Onshore oil & gas operations',
+         'text' => 'Drilling, production, and maintenance crews for onshore fields and plants.'],
     ],
 
     // "How we serve": core oil & gas role groups
@@ -45,15 +45,15 @@ return [
 
     // "Other services": wider recruitment sectors
     'other' => [
-        ['id' => 'construction', 'icon' => 'crane', 'title' => 'Construction', 'cta' => 'Request construction staff', 'text' => 'Skilled and semi-skilled trades for building, road and infrastructure projects.',
-         'items' => ['Asphalt Worker', 'Welder', 'Carpenter', 'Scaffolding Worker', 'Concrete Worker', 'Sandblaster', 'Earthwork Operator', 'Steel Fixer', 'Electrician', 'Sheet Metal Worker', 'Gypsum Worker', 'Plasterer', 'Fitter', 'Mason', 'Rigger', 'Tire Man', 'Tiler', 'Erector', 'Painter', 'Plumber', 'Road Surveyor', 'AC Installer']],
-        ['id' => 'engineering', 'icon' => 'clipboard', 'title' => 'Engineers & Technicians', 'cta' => 'Request engineers & technicians', 'text' => 'Qualified engineers and technicians for plants, projects and maintenance.',
+        ['id' => 'construction', 'icon' => 'crane', 'title' => 'Construction', 'cta' => 'Request construction staff', 'text' => 'Skilled and semi-skilled trades for building, road, and infrastructure projects.',
+         'items' => ['Asphalt Worker', 'Welder', 'Carpenter', 'Scaffolding Worker', 'Concrete Worker', 'Sandblaster', 'Earthwork Operator', 'Steel Fixer', 'Electrician', 'Sheet Metal Worker', 'Gypsum Worker', 'Plasterer', 'Fitter', 'Mason', 'Rigger', 'Tyre Fitter', 'Tiler', 'Erector', 'Painter', 'Plumber', 'Road Surveyor', 'AC Technician']],
+        ['id' => 'engineering', 'icon' => 'clipboard', 'title' => 'Engineers & Technicians', 'cta' => 'Request engineers & technicians', 'text' => 'Qualified engineers and technicians for plants, projects, and maintenance.',
          'items' => ['Chemical Engineer', 'Planning Engineer', 'Civil Engineer', 'Process Engineer', 'Electrical Engineer', 'Production Engineer', 'Environment Engineer', 'Refrigeration Mechanic', 'Maintenance Engineer', 'Safety Engineer (HSE / site compliance)', 'Instrumentation Technician', 'Shift Engineer', 'Insulation Technician']],
-        ['id' => 'oil-gas', 'icon' => 'rig', 'title' => 'Oilfield Support Trades', 'cta' => 'Request oilfield support staff', 'text' => 'Field, plant and support personnel for upstream projects, alongside our dedicated oil & gas crews above.',
+        ['id' => 'oil-gas', 'icon' => 'rig', 'title' => 'Oilfield Support Trades', 'cta' => 'Request oilfield support staff', 'text' => 'Field, plant, and support personnel for upstream projects, alongside our dedicated oil & gas crews above.',
          'items' => ['Driller', 'Maintenance Technician', 'Drilling Engineer', 'Petroleum Engineer', 'Drilling Superintendent', 'Plant Operation Engineer', 'Field Service Technician', 'Wireline Operator', 'Operations Manager', 'Rig Superintendent', 'Rig Manager', 'OIM', 'Senior Toolpusher', 'Toolpusher', 'Night Pusher']],
-        ['id' => 'it', 'icon' => 'globe', 'title' => 'IT & Technology', 'cta' => 'Request IT & technology staff', 'text' => 'Technology staff for offices, projects and site systems.',
+        ['id' => 'it', 'icon' => 'globe', 'title' => 'IT & Technology', 'cta' => 'Request IT & technology staff', 'text' => 'Technology staff for offices, projects, and site systems.',
          'items' => ['AutoCAD Draftsman', 'IT / Computer Engineer', 'IT Support Specialist', 'Computer Operator', 'IT Technician', 'Hardware Technician', 'Network Technician', 'System Administrator', 'Database Administrator', 'IT Trainer', 'IT Project Manager']],
-        ['id' => 'hospitality', 'icon' => 'users', 'title' => 'Restaurant & Hospitality', 'cta' => 'Request hospitality staff', 'text' => 'Service and support staff for camps, hotels and restaurants.',
+        ['id' => 'hospitality', 'icon' => 'users', 'title' => 'Restaurant & Hospitality', 'cta' => 'Request hospitality staff', 'text' => 'Service and support staff for camps, hotels, and restaurants.',
          'items' => ['Camp Boss', 'Cook', 'Assistant Cook', 'Butcher', 'Waiter / Waitress', 'Guest Service Attendant', 'Counter Attendant', 'Housekeeper', 'Janitor', 'Dishwasher', 'Laundry Worker', 'Gardener', 'Food Production Worker']],
         ['id' => 'manufacturing', 'icon' => 'factory', 'title' => 'Manufacturing', 'cta' => 'Request manufacturing staff', 'text' => 'Factory and workshop workers for production lines.',
          'items' => ['Aluminium & Glass Worker', 'Processing Worker', 'Assembler', 'Storekeeper', 'Material Handler / Loader', 'Tailor', 'Electronics Worker', 'Textile Worker', 'Machine Cleaner', 'Tyre & Tube Repairer', 'Mould Cleaning Operator']],

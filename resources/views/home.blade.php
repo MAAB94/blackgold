@@ -15,13 +15,13 @@
     'address' => [
         [
             '@type' => 'PostalAddress',
-            'streetAddress' => 'Al Shoumoukh Towers, Tower A, 6th Floor, Unit 4, C Ring Road',
+            'streetAddress' => 'Al Mannai Building, First Floor, Office No. 5, Old Airport Road, next to Al Matar Center, P.O. Box 80486',
             'addressLocality' => 'Doha',
             'addressCountry' => 'QA',
         ],
         [
             '@type' => 'PostalAddress',
-            'streetAddress' => 'Office Ground Floor, I-14/4, Street No. 77',
+            'streetAddress' => 'Ground Floor, Street No. 77, Sector I-14/4',
             'addressLocality' => 'Islamabad',
             'addressCountry' => 'PK',
         ],
@@ -48,7 +48,7 @@
         <div class="hero__copy">
             <div class="slide-captions">
                 @foreach($site['slides'] as $i => $slide)
-                    <div class="slide-caption {{ $i === 0 ? 'is-active' : '' }}" role="group" aria-roledescription="slide" aria-label="{{ $i + 1 }} of {{ count($site['slides']) }}" @if($i !== 0) aria-hidden="true" @endif>
+                    <div class="slide-caption {{ $i === 0 ? 'is-active' : '' }}" @isset($slide['actions']) data-actions="{{ $slide['actions'] }}" @endisset role="group" aria-roledescription="slide" aria-label="{{ $i + 1 }} of {{ count($site['slides']) }}" @if($i !== 0) aria-hidden="true" @endif>
                         <p class="eyebrow">{{ $slide['eyebrow'] }}</p>
                         @if($i === 0)
                             <h1>{!! $slide['title'] !!}</h1>
@@ -62,9 +62,13 @@
                     </div>
                 @endforeach
             </div>
-            <div class="hero__actions">
+            <div class="hero__actions" data-actions="default">
                 <a href="#request-manpower" class="btn btn--gold">Hire Manpower <x-icon name="arrow"/></a>
                 <a href="#contact" class="btn btn--ghost">Contact Us</a>
+            </div>
+            <div class="hero__actions" data-actions="rig" hidden>
+                <a href="{{ route('rig-hub') }}" class="btn btn--gold">Explore Rig Hub <x-icon name="arrow"/></a>
+                <a href="#request-manpower" class="btn btn--ghost">Hire Manpower</a>
             </div>
             <div class="slider-nav">
                 <button class="slider-arrow" data-prev aria-label="Previous slide"><x-icon name="arrow" style="transform:rotate(180deg)"/></button>
@@ -90,7 +94,12 @@
             </a>
             <a href="{{ route('training.asp-csp') }}" class="help-link">
                 <span class="help-link__icon"><x-icon name="cap"/></span>
-                <span><strong>Training, ISO &amp; Certifications</strong><small>ASP / CSP exam prep, ISO, third-party certifications</small></span>
+                <span><strong>Training &amp; Exam Prep</strong><small>ASP / CSP / PMP, ISO &amp; HSE courses</small></span>
+                <x-icon name="arrow" class="help-link__arrow"/>
+            </a>
+            <a href="{{ route('services') }}#third-party" class="help-link">
+                <span class="help-link__icon"><x-icon name="shield"/></span>
+                <span><strong>Third-Party Certification &amp; Audits</strong><small>Inspection, ISO &amp; HSE compliance audits</small></span>
                 <x-icon name="arrow" class="help-link__arrow"/>
             </a>
             <a href="{{ route('rig-hub') }}" class="help-link">
@@ -108,7 +117,7 @@
         <div><x-icon name="factory"/><span><strong>Oil &amp; gas focus</strong> Core operations &amp; field assurance</span></div>
         <div><x-icon name="shield"/><span><strong>HSE first</strong> Safety-trained crews &amp; compliance</span></div>
         <a href="{{ route('rig-hub') }}"><x-icon name="rig"/><span><strong>Rig Hub</strong> Rig availability &amp; market intelligence</span></a>
-        <a href="{{ route('markets') }}"><x-icon name="handshake"/><span><strong>Partner corridors</strong> Regional associates &amp; alliance network</span></a>
+        <a href="{{ route('markets') }}"><x-icon name="handshake"/><span><strong>Global networks</strong> Industry associates &amp; alliance&nbsp;partners</span></a>
     </div>
 </section>
 
@@ -118,15 +127,15 @@
         <div>
             <p class="eyebrow">About Black Gold</p>
             <h2 class="section__title">Field experience you can rely on</h2>
-            <p>Black Gold Consultants is an oil and gas manpower, training, consultancy and compliance partner, supported by rig intelligence and inspection pathways. Our team brings hands-on experience across Qatar, Iraq and Pakistan, alongside project-corridor coordination in markets such as Libya, so we understand the trades, certifications and site conditions your projects demand.</p>
-            <p>From a single specialist to a full rig crew, we manage the full cycle: requirement planning, sourcing, trade testing, medicals, visas and mobilisation.</p>
+            <p>Black Gold Consultants is an oil and gas manpower, training, consultancy, and compliance partner, supported by rig intelligence and inspection pathways. Our team brings hands-on experience across Qatar, Iraq, and Pakistan, alongside proven project delivery in markets such as Libya, so we understand the trades, certifications, and site conditions your projects demand.</p>
+            <p>From a single specialist to a full rig crew, we manage the full cycle: requirement planning, sourcing, trade testing, medicals, visas, and mobilisation.</p>
             <a href="#process" class="link-arrow">See our recruitment process <x-icon name="arrow"/></a>
         </div>
         <div class="why">
             <h3>Why choose us</h3>
             <ul>
-                <li><x-icon name="check"/><span><strong>Sector specialists.</strong> Focused on oil, gas, energy infrastructure and technical compliance across onshore, offshore and industrial projects.</span></li>
-                <li><x-icon name="check"/><span><strong>Verified candidates.</strong> Documents, trade experience and safety certificates are screened and verified before shortlisting.</span></li>
+                <li><x-icon name="check"/><span><strong>Sector specialists.</strong> Focused on oil, gas, energy infrastructure, and technical compliance across onshore, offshore, and industrial projects.</span></li>
+                <li><x-icon name="check"/><span><strong>Verified candidates.</strong> Documents, trade experience, and safety certificates are screened and verified before shortlisting.</span></li>
                 <li><x-icon name="check"/><span><strong>Safety built in.</strong> Practical HSE readiness and training standards raise crew discipline before deployment.</span></li>
                 <li><x-icon name="check"/><span><strong>One point of contact.</strong> A dedicated coordinator manages communication from initial requirement to site mobilisation.</span></li>
                 <li><x-icon name="check"/><span><strong>Ethical recruitment.</strong> Transparent hiring with clear documentation and zero hidden charges to candidates.</span></li>
@@ -147,25 +156,25 @@
             <article class="card card--service">
                 <span class="card__icon"><x-icon name="users"/></span>
                 <h3>Manpower Recruitment</h3>
-                <p>Skilled, semi-skilled and technical specialists for rigs, plants and industrial sites across regional corridors.</p>
+                <p>Skilled, semi-skilled, and technical specialists for rigs, plants, and industrial sites across regional networks.</p>
                 <a href="{{ route('manpower') }}" class="link-arrow">Learn more <x-icon name="arrow"/></a>
             </article>
             <article class="card card--service">
                 <span class="card__icon"><x-icon name="cap"/></span>
                 <h3>Training</h3>
-                <p>ASP / CSP exam preparation, practical HSE courses and technical readiness programmes.</p>
-                <a href="{{ route('training.asp-csp') }}" class="link-arrow">ASP / CSP courses <x-icon name="arrow"/></a>
+                <p>ASP / CSP / PMP exam preparation, practical HSE courses, and technical readiness programmes.</p>
+                <a href="{{ route('training.asp-csp') }}" class="link-arrow">Training courses <x-icon name="arrow"/></a>
             </article>
             <article class="card card--service">
                 <span class="card__icon"><x-icon name="clipboard"/></span>
                 <h3>Consultancy</h3>
-                <p>Workforce planning, HSE management systems and operational support for oil, gas and industrial projects.</p>
+                <p>Workforce planning, HSE management systems, and operational support for oil, gas, and industrial projects.</p>
                 <a href="{{ route('services') }}#consultancy" class="link-arrow">Learn more <x-icon name="arrow"/></a>
             </article>
             <article class="card card--service">
                 <span class="card__icon"><x-icon name="award"/></span>
                 <h3>Audit &amp; ISO</h3>
-                <p>Implementation support and internal audits for ISO 9001, ISO 14001, ISO 45001 and other applicable standards.</p>
+                <p>Implementation support and internal audits for ISO 9001, ISO 14001, ISO 45001, and other applicable standards.</p>
                 <a href="{{ route('services') }}#audit-iso" class="link-arrow">Learn more <x-icon name="arrow"/></a>
             </article>
             <article class="card card--service">
@@ -177,10 +186,15 @@
             <article class="card card--service">
                 <span class="card__icon"><x-icon name="search"/></span>
                 <h3>HSE Equipment Inspection</h3>
-                <p>Pre-mobilisation, lifting and site-readiness inspection support for rig and field operations.</p>
+                <p>Pre-mobilisation, lifting, and site-readiness inspection support for rig and field operations.</p>
                 <a href="{{ route('services') }}#equipment-inspection" class="link-arrow">Learn more <x-icon name="arrow"/></a>
             </article>
         </div>
+        <a href="{{ route('rig-hub') }}" class="rig-strip">
+            <span class="card__icon"><x-icon name="rig"/></span>
+            <span class="rig-strip__body"><strong>Rig Hub</strong> Track rig availability and connect directly with rig owners for charters, idle-rig listings, and crew support.</span>
+            <span class="link-arrow">Explore Rig Hub <x-icon name="arrow"/></span>
+        </a>
         <p class="svc-more"><a href="{{ route('services') }}" class="btn btn--ghost">View all services <x-icon name="arrow"/></a></p>
     </div>
 </section>
@@ -199,7 +213,7 @@
                     <span class="card__icon card__icon--gold"><x-icon :name="$icons[$industry['key']]"/></span>
                     <h3>{{ $industry['title'] }}</h3>
                     <p>{{ $industry['text'] }}</p>
-                    <span class="link-arrow">See the service <x-icon name="arrow"/></span>
+                    <span class="link-arrow">Explore sector <x-icon name="arrow"/></span>
                 </a>
             @endforeach
         </div>
@@ -212,14 +226,14 @@
         <div class="section__head">
             <p class="eyebrow">Our process</p>
             <h2 class="section__title">From requirement to site in five steps</h2>
-            <p class="section__sub">Audits, training and inspection scopes follow the same structured milestone tracking as recruitment.</p>
+            <p class="section__sub">Audits, training, and inspection scopes follow the same structured milestone tracking as recruitment.</p>
         </div>
         <ol class="steps">
-            <li><span class="steps__num">1</span><h3>Requirement</h3><p>We agree trades, headcount, certifications, start date and site HSE requirements with you.</p></li>
+            <li><span class="steps__num">1</span><h3>Requirement</h3><p>We agree trades, headcount, certifications, start date, and site HSE requirements with you.</p></li>
             <li><span class="steps__num">2</span><h3>Sourcing</h3><p>Targeted sourcing and talent-pool screening to reach qualified candidates.</p></li>
             <li><span class="steps__num">3</span><h3>Screening &amp; trade test</h3><p>Interviews, document checks, HSE and certification verification, and practical trade tests.</p></li>
-            <li><span class="steps__num">4</span><h3>Medical &amp; visa</h3><p>Medicals, emigration / protector clearance and visa processing handled end to end.</p></li>
-            <li><span class="steps__num">5</span><h3>Mobilisation</h3><p>Travel, pre-departure and site briefing, arrival on site, and follow-up after deployment.</p></li>
+            <li><span class="steps__num">4</span><h3>Medical &amp; visa</h3><p>Medicals, emigration / protector clearance, and visa processing handled end to end.</p></li>
+            <li><span class="steps__num">5</span><h3>Mobilisation</h3><p>Travel, pre-departure, and site briefing, arrival on site, and follow-up after deployment.</p></li>
         </ol>
     </div>
 </section>
@@ -237,7 +251,7 @@
 
         @if($jobs->isEmpty())
             <div class="empty empty--jobs">
-                <p>No active requisitions are open for public application at the moment. Join our energy talent pool and our recruitment team will reach out when a matching onshore, offshore or project role opens.</p>
+                <p>No active requisitions are open for public application at the moment. Join our energy talent pool and our recruitment team will reach out when a matching onshore, offshore, or project role opens.</p>
                 <ul class="pills" aria-label="Disciplines we recruit">
                     <li>Drilling &amp; Workover</li><li>Offshore &amp; Marine</li><li>HSE &amp; Inspection</li><li>Mechanical &amp; Welding</li><li>ISO / QA-QC</li>
                 </ul>
@@ -325,8 +339,8 @@
             <h3>What clients get</h3>
             <div class="ally__outcomes">
                 <div><span>1</span><strong>Safety-ready crews</strong><p>Workers trained and verified against HSE standards before they reach site.</p></div>
-                <div><span>2</span><strong>One point of contact</strong><p>Manpower, process-safety and inspection support coordinated through a single partnership.</p></div>
-                <div><span>3</span><strong>Marine &amp; offshore coverage</strong><p>Support for high-hazard operations across Qatar, the Gulf and regional partner corridors.</p></div>
+                <div><span>2</span><strong>One point of contact</strong><p>Manpower, process-safety, and inspection support coordinated through a single partnership.</p></div>
+                <div><span>3</span><strong>Marine &amp; offshore coverage</strong><p>Support for high-hazard operations across Qatar, the Gulf, and regional partner networks.</p></div>
             </div>
             <div class="ally__actions">
                 <a href="{{ $home ?? '' }}#request-manpower" class="btn btn--gold">Request safety-ready manpower</a>
@@ -372,7 +386,7 @@
                         @include('partials.field', ['bag' => 'manpower', 'name' => 'email', 'label' => 'Work email', 'type' => 'email', 'required' => true])
                         @include('partials.field', ['bag' => 'manpower', 'name' => 'phone', 'label' => 'Phone / WhatsApp', 'type' => 'tel', 'required' => true])
                         @include('partials.field', ['bag' => 'manpower', 'name' => 'country', 'label' => 'Project country', 'type' => 'select', 'options' => $site['countries'], 'required' => true])
-                        @include('partials.field', ['bag' => 'manpower', 'name' => 'industry', 'label' => 'Industry', 'type' => 'select', 'options' => array_column($site['industries'], 'title')])
+                        @include('partials.field', ['bag' => 'manpower', 'name' => 'industry', 'label' => 'Service / industry', 'type' => 'select', 'options' => $site['form_industries']])
                         @php $scopes = old('_form') === 'manpower' ? (array) old('service_scope', []) : []; @endphp
                         <fieldset class="field field--wide rig-services">
                             <legend>Service scope <small>(optional, choose all that apply)</small></legend>
@@ -384,8 +398,8 @@
                         </fieldset>
                         @include('partials.field', ['bag' => 'manpower', 'name' => 'positions', 'label' => 'Positions / trades needed', 'placeholder' => 'e.g. 10 Derrickmen, 5 Welders', 'required' => true, 'wide' => true])
                         @include('partials.field', ['bag' => 'manpower', 'name' => 'headcount', 'label' => 'Total headcount', 'type' => 'number'])
-                        @include('partials.field', ['bag' => 'manpower', 'name' => 'start_date', 'label' => 'Required start date (day / month / year)', 'type' => 'date'])
-                        @include('partials.field', ['bag' => 'manpower', 'name' => 'message', 'label' => 'Additional details', 'type' => 'textarea', 'wide' => true, 'placeholder' => 'Share rotation / MOB terms, HSE or certification requirements, or a tender reference.'])
+                        @include('partials.field', ['bag' => 'manpower', 'name' => 'start_date', 'label' => 'Required start date', 'type' => 'date'])
+                        @include('partials.field', ['bag' => 'manpower', 'name' => 'message', 'label' => 'Additional details', 'type' => 'textarea', 'wide' => true, 'placeholder' => 'Share rotation / MOB terms, HSE and certification needs, or a tender reference.'])
                     </div>
                     <fieldset class="consent-box">
                         <legend>Your consent <span class="req" aria-hidden="true">*</span></legend>
@@ -473,7 +487,7 @@
             <div>
                 <p class="eyebrow">Global Presence</p>
                 <h2 class="section__title">Where we work</h2>
-                <p class="section__sub">Core operational experience across Qatar, Iraq and Pakistan, supported by verified project corridors, technical sourcing and alliance partners across the Gulf, Africa and Europe, subject to local licensing and project scope.</p>
+                <p class="section__sub">Core operational experience across Qatar, Iraq, and Pakistan, supported by project delivery networks, technical sourcing, industry associates, and alliance partners across the Gulf, Africa, Europe, Central Asia, and the USA, subject to local licensing and project scope.</p>
             </div>
             @include('partials.presence-stats')
         </div>
@@ -488,11 +502,11 @@
 <section class="cta">
     <div class="container cta__inner">
         <div>
-            <h2>Need a crew on site soon?</h2>
-            <p>Talk to our team today and get a mobilisation plan for your project.</p>
+            <h2>Crews, compliance, and rig readiness</h2>
+            <p>Mobilised across international talent networks. Talk to our team today and get a plan for your project.</p>
         </div>
         <div class="cta__actions">
-            <a href="#request-manpower" class="btn btn--dark">Request Manpower</a>
+            <a href="#get-started" class="btn btn--dark">Talk to Us</a>
             <a href="https://wa.me/{{ $site['contacts']['pakistan']['whatsapp'] }}?text={{ rawurlencode($site['whatsapp_message']) }}" class="btn btn--light" target="_blank" rel="noopener"><x-icon name="whatsapp"/> WhatsApp us</a>
         </div>
     </div>

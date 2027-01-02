@@ -36,7 +36,7 @@
     @if($locale === 'ar')
         <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     @endif
-    <link rel="stylesheet" href="{{ asset('css/site.css') }}?v=13">
+    <link rel="stylesheet" href="{{ asset('css/site.css') }}?v=15">
     @foreach($locales as $code => $l)
         <link rel="alternate" hreflang="{{ $code }}" href="{{ url()->current() }}?lang={{ $code }}">
     @endforeach
@@ -70,8 +70,11 @@
                     <li class="has-dropdown">
                         <a href="{{ route('training.asp-csp') }}" @class(['is-active' => request()->routeIs('training.*')])>Training</a>
                         <ul class="dropdown">
+                            <li><a href="{{ route('training.asp-csp') }}#training-hse">HSE Training &amp; Field Safety</a></li>
+                            <li><a href="{{ route('training.asp-csp') }}#training-iso">ISO Training &amp; Lead Auditors</a></li>
                             <li><a href="{{ route('training.asp-csp') }}">ASP / CSP Exam Preparation</a></li>
-                            <li><a href="{{ route('training.asp-csp') }}#courses">HSE &amp; ISO Courses</a></li>
+                            <li><a href="{{ route('training.pmp') }}">PMP&reg; &amp; Leadership Programmes</a></li>
+                            <li><a href="{{ route('training.asp-csp') }}#training-inspections">Equipment Inspection &amp; Operator Assessment</a></li>
                         </ul>
                     </li>
                     <li class="has-dropdown">
@@ -129,7 +132,7 @@
                         <span class="brand__text">Black Gold<small>Consultants</small></span>
                     @endif
                 </a>
-                <p class="footer__about">Oil &amp; Gas and Construction Manpower, Training, and ISO Consultancy. Supporting employers across Qatar, Iraq, the Gulf and partner corridors with vetted talent from international pools and regional associates.</p>
+                <p class="footer__about">Manpower, training, ISO consultancy, audits, inspections, and third-party certifications, supporting employers across Qatar, Iraq, the Gulf, Africa, Europe, and global partner networks with vetted talent and rig availability intelligence.</p>
                 @if($site['licence'])
                     <p class="footer__licence">OEP Licence No. {{ $site['licence'] }}</p>
                 @endif
@@ -148,6 +151,7 @@
                     <li><a href="{{ route('manpower') }}">Manpower Recruitment</a></li>
                     <li><a href="{{ route('services') }}#mud-logging">Mud Logging</a></li>
                     <li><a href="{{ route('training.asp-csp') }}">ASP / CSP Exam Preparation</a></li>
+                    <li><a href="{{ route('training.pmp') }}">PMP&reg; Exam Preparation</a></li>
                     <li><a href="{{ route('training.asp-csp') }}#courses">HSE &amp; ISO Courses</a></li>
                     <li><a href="{{ route('services') }}#consultancy">Consultancy</a></li>
                     <li><a href="{{ route('services') }}#audit-iso">Audit &amp; ISO</a></li>
@@ -168,7 +172,7 @@
                 <p>{{ $qa['address'] }}</p>
                 @if($qa['phone'])<p><a href="tel:{{ preg_replace('/\s+/', '', $qa['phone']) }}">{{ $qa['phone'] }}</a></p>@endif
                 <p><a href="mailto:{{ $site['email'] }}">{{ $site['email'] }}</a></p>
-                <p><a href="{{ route('markets') }}#offices" class="footer__more">All our offices worldwide &rarr;</a></p>
+                <p><a href="{{ route('markets') }}#offices" class="footer__more">Global presence &amp; markets &rarr;</a></p>
             </div>
             <div>
                 <h3>Pakistan office</h3>
@@ -202,7 +206,7 @@
         </button>
     </div>
 
-    <script src="{{ asset('js/site.js') }}?v=4" defer></script>
+    <script src="{{ asset('js/site.js') }}?v=5" defer></script>
     @stack('scripts')
     <span hidden id="i18n-found">found</span><span hidden id="i18n-nomatch">No match, ask us</span>
 </body>

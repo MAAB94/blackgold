@@ -3,7 +3,7 @@
     $stats = [
         [$places->count(), 'Countries'],
         [$places->whereIn('type', ['hq', 'office'])->count(), 'Offices'],
-        [$places->pluck('continent')->map(fn ($c) => $c === 'Middle East' ? 'Asia' : $c)->unique()->count(), 'Continents'],
+        [$places->pluck('continent')->map(fn ($c) => match ($c) { 'Middle East', 'Central Asia' => 'Asia', 'Europe & Middle East' => 'Europe', default => $c })->unique()->count(), 'Continents'],
         [$places->where('type', 'partner')->count(), 'Alliance partners'],
     ];
 @endphp

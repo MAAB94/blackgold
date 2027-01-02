@@ -25,7 +25,7 @@
             <span>{{ $s['outcome'] }}</span>
         </div>
         <div class="svc__actions">
-            <a href="{{ $waUrl }}" class="btn btn--gold btn--sm" target="_blank" rel="noopener">Discuss this service <x-icon name="arrow"/></a>
+            <a href="{{ $waUrl }}" class="btn btn--gold btn--sm" target="_blank" rel="noopener">{{ $s['cta_discuss'] ?? 'Discuss this service' }} <x-icon name="arrow"/></a>
             @if(!empty($s['manpower']))
                 <a href="{{ route('home') }}#request-manpower" class="btn btn--outline btn--sm">{{ $s['cta_label'] ?? 'Request this manpower' }}</a>
             @endif
@@ -59,7 +59,7 @@
                             @elseif($g['style'] === 'defs')
                                 <dl class="svc-defs">
                                     @foreach($g['items'] as [$term, $desc])
-                                        <div><dt>{{ $term }}</dt><dd>{{ $desc }}</dd></div>
+                                        <div><dt>{{ $term }}</dt><dd>{!! preg_replace('/([\w.+-]+@[\w-]+\.[\w.]*\w)/', '<a href="mailto:$1">$1</a>', e($desc)) !!}</dd></div>
                                     @endforeach
                                 </dl>
                             @elseif($g['style'] === 'chips')

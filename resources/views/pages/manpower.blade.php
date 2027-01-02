@@ -1,7 +1,7 @@
 @extends('layouts.app')
 
 @section('title', 'Manpower Recruitment for Oil & Gas | Black Gold Consultants')
-@section('description', 'Global manpower solutions for drilling, workover, production, onshore and offshore operations, plus construction, engineering, IT, hospitality and manufacturing recruitment from Black Gold Consultants.')
+@section('description', 'Global manpower solutions for drilling, workover, production, onshore, and offshore operations, plus construction, engineering, IT, hospitality and manufacturing recruitment from Black Gold Consultants.')
 
 @php
     $coreCount = collect($mp['roles'])->sum(fn ($g) => count($g['items']));
@@ -20,7 +20,7 @@
         </nav>
         <p class="eyebrow">Manpower Recruitment</p>
         <h1>Global manpower solutions for <span class="gold">drilling, energy, construction, production &amp; technical trades</span></h1>
-        <p class="hero__lead">Onshore, offshore and corridor crews, from single specialists to complete teams, across workover, industrial projects and multi-sector technical trades.</p>
+        <p class="hero__lead">Onshore, offshore, and project crews, from single specialists to complete teams, across workover, industrial projects, and multi-sector technical trades.</p>
         <div class="hero__actions">
             <a href="{{ route('home') }}#request-manpower" class="btn btn--gold">Request Manpower <x-icon name="arrow"/></a>
             <a href="{{ route('home') }}#submit-cv" class="btn btn--ghost">Apply for a Job</a>
@@ -29,7 +29,7 @@
             <div><dt>{{ $coreCount }}</dt><dd>Oil &amp; gas positions</dd></div>
             <div><dt>{{ $otherCount }}</dt><dd>Trades in other sectors</dd></div>
             <div><dt>{{ count($mp['sectors']) }}</dt><dd>Oil &amp; gas segments</dd></div>
-            <div><dt>{{ count($site['markets']) }}</dt><dd>Active corridors</dd></div>
+            <div><dt>{{ count($site['markets']) }}</dt><dd>Core markets</dd></div>
         </dl>
     </div>
 </section>
@@ -40,8 +40,8 @@
         <div>
             <p class="eyebrow">Who we are</p>
             <h2 class="section__title">A specialised candidate database, backed by field experience</h2>
-            <p>With a truly specialised candidate database, we have the capacity to deliver global manpower solutions for drilling, workover, production, onshore and offshore operations, from individual specialists through to complete teams of expert professionals.</p>
-            <p>Our years of experience give us an in-depth understanding of the oil and gas industry. That knowledge is backed by relationships in the field and a powerful candidate database, so we can deliver global recruitment solutions for drilling, workover and marine operations, as well as construction and multi-sector technical trades.</p>
+            <p>With a truly specialised candidate database, we have the capacity to deliver global manpower solutions for drilling, workover, production, onshore, and offshore operations, from individual specialists through to complete teams of expert professionals.</p>
+            <p>Our years of experience give us an in-depth understanding of the oil and gas industry. That knowledge is backed by relationships in the field and a powerful candidate database, so we can deliver global recruitment solutions for drilling, workover, and marine operations, as well as construction and multi-sector technical trades.</p>
             <ul class="mp-ticks">
                 <li><x-icon name="users"/> Individuals or full crews</li>
                 <li><x-icon name="search"/> Screened &amp; trade-tested</li>

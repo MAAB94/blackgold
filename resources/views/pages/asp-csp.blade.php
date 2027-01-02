@@ -1,6 +1,6 @@
 @extends('layouts.app')
 
-@section('title', 'ASP & CSP Exam Preparation in Pakistan | Black Gold Consultants')
+@section('title', 'ASP and CSP Exam Preparation | Black Gold Consultants')
 @section('description', 'Prepare for the BCSP Associate Safety Professional (ASP) and Certified Safety Professional (CSP) exams with Black Gold Consultants. Eligibility, exam format, HSE and ISO courses, delivered face to face, online or blended.')
 
 @php
@@ -11,13 +11,13 @@
 @include('partials.page-hero', [
     'crumbs' => ['Training', 'ASP / CSP Exam Preparation'],
     'eyebrow' => 'Safety Training',
-    'title' => '<span class="gold">ASP and CSP</span> exam preparation',
-    'lead' => 'Prepare for the Associate Safety Professional (ASP) and Certified Safety Professional (CSP) exams awarded by the Board of Certified Safety Professionals (BCSP), with a trainer who holds the CSP.',
+    'title' => '<span class="gold">ASP and CSP</span> Exam Preparation',
+    'lead' => 'Prepare for the BCSP Associate Safety Professional (ASP) and Certified Safety Professional (CSP) exams with a CSP-certified trainer.',
     'actions' => '<a href="https://wa.me/'.$site['contacts']['pakistan']['whatsapp'].'?text='.rawurlencode($waCourse).'" class="btn btn--gold" target="_blank" rel="noopener">Enquire about the course</a><a href="#eligibility" class="btn btn--ghost">Check eligibility</a>',
 ])
 
 {{-- WHY CSP --}}
-<section class="section">
+<section class="section" id="training-asp-csp">
     <div class="container split">
         <div>
             <p class="eyebrow">About the CSP</p>
@@ -52,6 +52,12 @@
                 <h3>Associate Safety Professional</h3>
                 <p>A bachelor's degree or higher in any field from an accredited institution.</p>
                 <p class="note">Degrees earned outside the US must be evaluated for US equivalency by a NACES-member evaluator approved by BCSP.</p>
+                <h4 class="compare__sub">Key notes</h4>
+                <ul class="ticks">
+                    <li><x-icon name="check"/> Ideal starting point before the CSP if you are building core safety science depth.</li>
+                    <li><x-icon name="check"/> Can be taken alongside full-time work, subject to BCSP scheduling and rules.</li>
+                    <li><x-icon name="check"/> Foreign credentials must clear approved equivalency checks before exam registration.</li>
+                </ul>
             </article>
             <article class="compare__card compare__card--accent">
                 <span class="compare__tag">CSP</span>
@@ -59,14 +65,14 @@
                 <p>Four years of professional safety experience that meets all of these conditions:</p>
                 <ul class="ticks">
                     <li><x-icon name="check"/> Safety is your primary job function, not a collateral duty.</li>
-                    <li><x-icon name="check"/> Your main responsibility is preventing harm to people, property or the environment, not only responding to incidents.</li>
+                    <li><x-icon name="check"/> Your main responsibility is preventing harm to people, property, or the environment, not only responding to incidents.</li>
                     <li><x-icon name="check"/> Safety makes up at least 50% of your duties. Full time means at least 35 hours a week; part-time experience counts at about 900 hours a year.</li>
-                    <li><x-icon name="check"/> The role covers a broad range of hazards and the skills to recognise, evaluate and control them.</li>
-                    <li><x-icon name="check"/> It is professional level: others rely on your hazard identification, evaluation and control.</li>
+                    <li><x-icon name="check"/> The role covers a broad range of hazards and the skills to recognise, evaluate, and control them.</li>
+                    <li><x-icon name="check"/> It is professional level, so others rely on your hazard identification, evaluation, and control.</li>
                 </ul>
             </article>
         </div>
-        <p class="note note--center">Exact degree accreditation, exemptions and experience rules remain subject to BCSP's current eligibility criteria. Check <a href="https://www.bcsp.org" target="_blank" rel="noopener">bcsp.org</a> before you apply.</p>
+        <p class="note note--center">Exact degree accreditation, exemptions, and experience rules remain subject to BCSP's current eligibility criteria. Check <a href="https://www.bcsp.org" target="_blank" rel="noopener">bcsp.org</a> before you apply.</p>
     </div>
 </section>
 
@@ -87,15 +93,19 @@
             <div><x-icon name="globe"/><strong>Pearson VUE</strong><span>Check the candidate brochure on <a href="https://www.bcsp.org" target="_blank" rel="noopener">bcsp.org</a></span></div>
         </div>
 
-        <h3 class="sub-title">Selected ASP exam domains</h3>
+        <h3 class="sub-title">ASP exam domains</h3>
         <div class="domains">
-            <div><span>Domain 1</span><strong>Advanced Science and Math</strong><em>7.4%</em><i style="--w:7.4"></i></div>
-            <div><span>Domain 5</span><strong>Emergency Response Management</strong><em>9.57%</em><i style="--w:9.57"></i></div>
-            <div><span>Domain 6</span><strong>Industrial Hygiene and Occupational Health</strong><em>12.59%</em><i style="--w:12.59"></i></div>
-            <div><span>Domain 7</span><strong>Environmental Management</strong><em>8.68%</em><i style="--w:8.68"></i></div>
-            <div><span>Domain 8</span><strong>Training, Education and Communication</strong><em>12.35%</em><i style="--w:12.35"></i></div>
+            <div><span>Domain 1</span><strong>Mathematical Calculations</strong><em>10%</em><i style="--w:10"></i></div>
+            <div><span>Domain 2</span><strong>Safety Programs and Concepts</strong><em>25%</em><i style="--w:25"></i></div>
+            <div><span>Domain 3</span><strong>Ergonomics</strong><em>8%</em><i style="--w:8"></i></div>
+            <div><span>Domain 4</span><strong>Fire Prevention and Protection</strong><em>12%</em><i style="--w:12"></i></div>
+            <div><span>Domain 5</span><strong>Emergency Preparedness and Response</strong><em>10%</em><i style="--w:10"></i></div>
+            <div><span>Domain 6</span><strong>Industrial Hygiene and Occupational Health</strong><em>12%</em><i style="--w:12"></i></div>
+            <div><span>Domain 7</span><strong>Environmental Management</strong><em>7%</em><i style="--w:7"></i></div>
+            <div><span>Domain 8</span><strong>Training, Education, and Communication</strong><em>11%</em><i style="--w:11"></i></div>
+            <div><span>Domain 9</span><strong>Legal</strong><em>5%</em><i style="--w:5"></i></div>
         </div>
-        <p class="note note--dark">Share of ASP exam questions per domain. See the current ASP blueprint on <a href="https://www.bcsp.org" target="_blank" rel="noopener">bcsp.org</a> for every domain.</p>
+        <p class="note note--dark">Domain titles, blueprint coverage, and percentage weights follow the current BCSP ASP blueprint (version 2024.04.24) and are provided for study orientation only. They remain subject to BCSP updates; verify the current ASP examination blueprint and exact weightings at <a href="https://www.bcsp.org" target="_blank" rel="noopener">bcsp.org</a>.</p>
     </div>
 </section>
 
@@ -108,30 +118,31 @@
             <p class="section__sub">Delivered face to face at your premises, online, or blended.</p>
         </div>
         <div class="roles roles--3">
-            <article class="role">
-                <h3><x-icon name="cap"/> Qualifications &amp; Diplomas</h3>
-                <ul><li>NEBOSH IGC Level 3 (UK)</li><li>OTHM Level 3 / 6 / 7</li><li>NVQ Level 3 (UK)</li><li>IOSH Managing Safely (UK)</li><li>Documents Controller (UK)</li><li>International Diploma in Safety Engineering</li></ul>
+            <article class="role" id="training-hse">
+                <h3><x-icon name="shield"/> HSE Training &amp; Field Safety</h3>
+                <ul><li>Work at Height</li><li>Confined Space and Rescue</li><li>Permit to Work: issuer, receiver, and authoriser roles</li><li>Lockout / Tagout (LOTO)</li><li>Gas Testing / Authorised Gas Tester (AGT)</li><li>H₂S Safety and SCBA</li><li>Hot Work</li><li>Electrical Safety</li><li>Scaffolding, and Lifting and Rigging</li><li>Fire Fighter</li><li>ECITB and AOSH UK courses</li></ul>
             </article>
             <article class="role">
-                <h3><x-icon name="award"/> Highfield &amp; UK Accredited Awards</h3>
-                <ul><li>First Aid at Work (Level 2)</li><li>Emergency First Aid, CPR and Defibrillation</li><li>Basic Life Support</li><li>Fire Safety (Level 2 / 3)</li><li>Train the Trainer</li><li>Risk Assessment</li><li>Accident and Incident Investigation</li></ul>
+                <h3><x-icon name="award"/> UK Qualifications &amp; Highfield Awards</h3>
+                <ul><li>NEBOSH IGC Level 3 (UK)</li><li>IOSH Managing Safely (UK)</li><li>First Aid at Work (Level 2)</li><li>Emergency First Aid, CPR, and Defibrillation</li><li>Basic Life Support</li><li>Fire Safety (Level 2 / 3)</li><li>Risk Assessment</li><li>Accident and Incident Investigation</li><li>Train the Trainer, including Scaffolding and Rigging</li></ul>
             </article>
-            <article class="role">
-                <h3><x-icon name="clipboard"/> ISO Auditor &amp; Management Systems</h3>
-                <ul><li>ISO 9001 (QMS) lead and internal auditor</li><li>ISO 14001 (EMS) lead and internal auditor</li><li>ISO 45001 (OH&amp;S) lead and internal auditor</li><li>ISO 22000 (FSMS) lead and internal auditor</li></ul>
-                <p class="role__note">Technical standards awareness: ISO 17842, ISO 17479 and ISO 15871.</p>
+            <article class="role" id="training-iso">
+                <h3><x-icon name="clipboard"/> ISO Training &amp; Lead Auditors</h3>
+                <ul><li>ISO 9001 (QMS)</li><li>ISO 14001 (EMS)</li><li>ISO 45001 (OH&amp;S)</li><li>ISO 22000 (FSMS)</li><li>Lead, internal, and IRCA auditor tracks</li></ul>
+                <p class="role__note">Technical standards awareness: ISO 17842, ISO 17479, and ISO 15871.</p>
             </article>
-            <article class="role">
-                <h3><x-icon name="shield"/> OHS &amp; Field Operations</h3>
-                <ul><li>Work at Height</li><li>Confined Space and Rescue</li><li>Scaffolding</li><li>Lifting and Rigging</li><li>Gas Testing</li><li>H₂S Safety and SCBA</li><li>Hot Work</li><li>Electrical Safety</li></ul>
+            <article class="role" id="training-pmp">
+                <h3><x-icon name="briefcase"/> PMP&reg; &amp; Leadership Programmes</h3>
+                <ul><li>PMI PMP&reg; exam preparation</li><li>PMI RMP&reg; (Risk Management Professional)</li><li>CFM (Certified Facility Manager)</li><li>OTHM Level 3 / 6 / 7 diplomas</li><li>NVQ Level 3 (UK)</li><li>Qualifi diplomas</li><li>Documents Controller (UK)</li><li>International Diploma in Safety Engineering</li></ul>
+                <p class="role__note"><a href="{{ route('training.pmp') }}">PMP&reg; Exam Preparation details &rarr;</a></p>
+            </article>
+            <article class="role" id="training-inspections">
+                <h3><x-icon name="search"/> Equipment Inspection &amp; Operator Assessment</h3>
+                <ul><li>Lifting equipment inspection</li><li>Heavy-equipment inspection</li><li>Practical operator assessments (cranes, forklifts, and earth-moving plant)</li><li>Rigger and banksman competency assessment</li></ul>
             </article>
             <article class="role">
                 <h3><x-icon name="globe"/> OSHA &amp; OSHAcademy (US standards)</h3>
                 <ul><li>OSHA in Construction</li><li>OSHA in General Industry</li><li>OSHAcademy (USA)</li></ul>
-            </article>
-            <article class="role">
-                <h3><x-icon name="file"/> AOSH UK catalogue</h3>
-                <ul><li>Lockout / Tagout (LOTO)</li><li>Permit to Work: issuer, receiver and authoriser roles</li><li>Gas Tester</li><li>Electrical Safety</li><li>Fire Fighter</li><li>Scaffolding and Rigging Train the Trainer</li></ul>
             </article>
         </div>
         <p class="note note--center">Regional regulatory awareness is also available, including OSHAD SF (Abu Dhabi). Accredited qualifications are delivered with, and awarded by, the relevant approved centres and awarding bodies.</p>
@@ -144,8 +155,9 @@
         <div class="alliance__badge">
             <span>Your trainer</span>
             <strong>CSP</strong>
-            <em>&middot;</em>
+            <em class="alliance__divider" aria-hidden="true"></em>
             <strong>IOSH Level 3</strong>
+            <small class="alliance__summary">Certified HSE trainer &amp; practitioner</small>
         </div>
         <div>
             <p class="eyebrow">Trainer credentials</p>
@@ -161,8 +173,8 @@
 </section>
 
 @include('partials.cta', [
-    'heading' => 'Ready to start your ASP or CSP journey?',
-    'text' => 'Ask about the next batch, course fee and schedule.',
+    'heading' => 'Ready to advance your career with globally recognised certifications?',
+    'text' => 'Enquire about upcoming batches, fees, and schedules for ASP, CSP, PMP®, ISO, and HSE safety courses.',
     'primaryUrl' => route('home').'#contact',
     'primaryLabel' => 'Contact us',
     'waText' => $waCourse,

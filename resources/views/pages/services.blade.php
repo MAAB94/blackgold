@@ -1,21 +1,21 @@
 @extends('layouts.app')
 
 @section('title', 'Our Services: Oil & Gas and Construction Manpower, Training and ISO | Black Gold Consultants')
-@section('description', 'Offshore, drilling, production and construction manpower, mud logging, wireline and drilling fluids, trade testing, mobilisation, ASP/CSP and HSE training, consultancy, ISO audits, third-party certification, NDT inspection and ESG from Black Gold Consultants.')
+@section('description', 'Offshore, drilling, production and construction manpower, mud logging, wireline, drilling fluids and well testing, trade testing, mobilisation, ASP/CSP, PMP and HSE training, consultancy, ISO audits, third-party certification, NDT inspection and ESG from Black Gold Consultants.')
 
 @php
     // Index every service by id, then group them into four pillars.
     $byId = collect(array_merge($catalog['core'], $catalog['complementary']))->keyBy('id');
     $pillars = [
-        ['key' => 'recruit', 'name' => 'Recruit', 'icon' => 'users', 'line' => 'Skilled crews for every phase of oil, gas and construction.',
+        ['key' => 'recruit', 'name' => 'Recruit', 'icon' => 'users', 'line' => 'Skilled crews for every phase of oil, gas, and construction.',
          'ids' => ['offshore', 'drilling', 'production', 'construction']],
-        ['key' => 'deploy', 'name' => 'Deploy', 'icon' => 'plane', 'line' => 'Tested, documented and on site when you need them.',
+        ['key' => 'deploy', 'name' => 'Deploy', 'icon' => 'plane', 'line' => 'Tested, documented, and on site when you need them.',
          'ids' => ['screening', 'mobilisation']],
-        ['key' => 'wellsite', 'name' => 'Wellsite', 'icon' => 'rig', 'line' => 'Mud logging, wireline and drilling fluids at the rig.',
-         'ids' => ['mud-logging', 'wireline', 'drilling-fluids']],
+        ['key' => 'wellsite', 'name' => 'Wellsite', 'icon' => 'rig', 'line' => 'Mud logging, wireline, drilling fluids, and well testing at the rig.',
+         'ids' => ['mud-logging', 'wireline', 'drilling-fluids', 'well-testing']],
         ['key' => 'train', 'name' => 'Train', 'icon' => 'cap', 'line' => 'Certify and upskill your people.',
-         'ids' => ['asp-csp', 'hse-training']],
-        ['key' => 'assure', 'name' => 'Assure', 'icon' => 'award', 'line' => 'Systems, audits, certification, inspection, ESG and specialist HSE support.',
+         'ids' => ['asp-csp', 'pmp', 'hse-training']],
+        ['key' => 'assure', 'name' => 'Assure', 'icon' => 'award', 'line' => 'Systems, audits, certification, inspection, ESG, and specialist HSE support.',
          'ids' => ['consultancy', 'audit-iso', 'third-party', 'equipment-inspection', 'europe-technical', 'esg', 'alliance']],
     ];
     $n = 0;
@@ -47,7 +47,7 @@
         </nav>
         <p class="eyebrow">Service Capability</p>
         <h1>Our <span class="gold">Services</span></h1>
-        <p class="hero__lead">Everything an energy or construction project needs to put safe, skilled people on site: we recruit them, deploy them, train them and assure the systems around them.</p>
+        <p class="hero__lead">Everything an energy or construction project needs on site: we recruit, deploy, and train the people, assure the systems around them, and provide the rig-sourcing support and technical assurance that back your operations, keeping your projects safe, compliant, and moving.</p>
         <div class="svc-hero__pillars">
             @foreach($pillars as $p)
                 <a href="#pillar-{{ $p['key'] }}" class="svc-hero__pill"><x-icon :name="$p['icon']"/> {{ $p['name'] }} <small>{{ count($p['items']) }}</small></a>
@@ -92,8 +92,8 @@
     <div class="container">
         <div class="section__head section__head--center">
             <p class="eyebrow">How it fits together</p>
-            <h2 class="section__title">From your requirement to the rig floor</h2>
-            <p class="section__sub">One team handles every step, so nothing falls between suppliers.</p>
+            <h2 class="section__title">From your requirement to site readiness</h2>
+            <p class="section__sub">One team handles every step, from sourcing and testing to mobilisation, training, and assurance, so nothing falls between suppliers.</p>
         </div>
         <ol class="journey">
             @foreach($journey as $i => $step)

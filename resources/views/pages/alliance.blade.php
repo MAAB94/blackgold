@@ -43,7 +43,7 @@
         <div>
             <p class="eyebrow">Alliance overview</p>
             <h2 class="section__title">People and safety, delivered together</h2>
-            <p>Black Gold Consultants sources, screens and mobilises skilled oil and gas personnel across our international talent corridors for operators and contractors in Qatar, Iraq, Libya and across the Gulf. New HSE Horizon brings process-safety engineering, barrier management and HSE management systems to high-hazard operations.</p>
+            <p>Black Gold Consultants sources, screens, and mobilises skilled oil and gas personnel across our international talent networks for operators and contractors in Qatar, Iraq, Libya, and across the Gulf, as well as selected European and African markets. New HSE Horizon brings process-safety engineering, barrier management and HSE management systems to high-hazard operations.</p>
             <p>Through this alliance, clients no longer have to manage a recruiter and a safety consultant separately. One coordinated team delivers verified crews and the safety systems that protect them, with a single point of contact from request to mobilisation.</p>
         </div>
         <aside class="why xa-partner-intro">
@@ -64,22 +64,22 @@
         </div>
         <div class="cards cards--4 xa-caps">
             <article class="card card--service">
-                <span class="xa-num">01</span>
+                <span class="xa-num">01</span><span class="xa-icon"><x-icon name="users"/></span>
                 <h3>Competency-assured manpower</h3>
                 <p>Rig crews, operators and technicians screened, trade-tested and checked against HSE competency standards before they reach site.</p>
             </article>
             <article class="card card--service">
-                <span class="xa-num">02</span>
+                <span class="xa-num">02</span><span class="xa-icon"><x-icon name="shield"/></span>
                 <h3>Integrated recruitment &amp; HSE solutions</h3>
                 <p>Staffing and safety support planned together, so new crews arrive into a site with the right procedures, barriers and supervision in place.</p>
             </article>
             <article class="card card--service">
-                <span class="xa-num">03</span>
+                <span class="xa-num">03</span><span class="xa-icon"><x-icon name="globe"/></span>
                 <h3>Global reach, regional depth</h3>
-                <p>Talent sourced across our international talent corridors, backed by offices in Qatar and Pakistan, New HSE Horizon's offices in Canada and Qatar, partner corridors including Italy, and hands-on Gulf experience.</p>
+                <p>Talent sourced across our international networks, backed by offices in Qatar and Pakistan, New HSE Horizon's offices in Canada and Qatar, partner hubs including Italy, and hands-on Gulf experience.</p>
             </article>
             <article class="card card--service">
-                <span class="xa-num">04</span>
+                <span class="xa-num">04</span><span class="xa-icon"><x-icon name="cap"/></span>
                 <h3>Training &amp; certification pathway</h3>
                 <p>ASP / CSP exam preparation, HSE and ISO courses delivered as preparatory or partner-enabled pathways, with final certifications issued by recognised awarding and third-party bodies.</p>
             </article>

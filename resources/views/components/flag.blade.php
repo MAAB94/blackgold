@@ -17,6 +17,8 @@ $flags = [
     'AE' => '<svg viewBox="0 0 30 20"><rect width="30" height="6.67" fill="#00732F"/><rect y="6.67" width="30" height="6.67" fill="#fff"/><rect y="13.33" width="30" height="6.67" fill="#000"/><rect width="7.5" height="20" fill="#FF0000"/></svg>',
     'KW' => '<svg viewBox="0 0 30 20"><rect width="30" height="6.67" fill="#007A3D"/><rect y="6.67" width="30" height="6.67" fill="#fff"/><rect y="13.33" width="30" height="6.67" fill="#CE1126"/><polygon points="0,0 7.5,6.67 7.5,13.33 0,20" fill="#000"/></svg>',
     'OM' => '<svg viewBox="0 0 30 20"><rect width="30" height="20" fill="#DB161B"/><rect x="8" width="22" height="6.67" fill="#fff"/><rect x="8" y="13.33" width="22" height="6.67" fill="#008000"/><path d="M2.4 2.2l3.2 3.2M5.6 2.2 2.4 5.4M4 1.6v5" stroke="#fff" stroke-width=".7" fill="none"/></svg>',
+    'KZ' => '<svg viewBox="0 0 30 20"><rect width="30" height="20" fill="#00AFCA"/><path d="M2 1.5v17" stroke="#FEC50C" stroke-width="1.1" stroke-dasharray="1 .7"/><g fill="#FEC50C"><circle cx="16" cy="8.4" r="2.9"/><path d="M16 3.9l.5 1.3h-1zM16 12.9l.5-1.3h-1zM11.5 8.4l1.3.5v-1zM20.5 8.4l-1.3.5v-1zM12.8 5.2l1.2.6-.6.6zM19.2 5.2l-1.2.6.6.6zM12.8 11.6l1.2-.6-.6-.6zM19.2 11.6l-1.2-.6.6-.6z"/><path d="M10.5 13.6c2 .9 3.6 1.2 5.5 1.2s3.5-.3 5.5-1.2c-1.2 1.6-3.2 2.4-5.5 2.4s-4.3-.8-5.5-2.4z"/></g></svg>',
+    'TR' => '<svg viewBox="0 0 30 20"><rect width="30" height="20" fill="#E30A17"/><circle cx="11" cy="10" r="5" fill="#fff"/><circle cx="12.25" cy="10" r="4" fill="#E30A17"/><polygon points="14.1,10 17.9,8.77 15.55,11.99 15.55,8.01 17.9,11.23" fill="#fff"/></svg>',
 ];
 $svg = $flags[strtoupper($code)] ?? '';
 @endphp

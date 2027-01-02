@@ -1318,10 +1318,6 @@ a[href^="tel:"] { direction: ltr; unicode-bidi: isolate; display: inline-block; 
 #get-started, #request-manpower, #submit-cv, #list-rig, #charter-rig, #desk { scroll-margin-top: 110px; }
 .nav__cta.is-current { box-shadow: 0 0 0 3px rgba(201,162,39,.35); }
 @media (min-width: 1081px) {
-    .geo-markets__grid { grid-template-columns: repeat(6, minmax(0, 1fr)); }
-    .geo-markets__grid > * { grid-column: span 2; }
-    .geo-markets__grid > :nth-last-child(2):nth-child(3n+1) { grid-column: 2 / span 2; }
-    .geo-markets__grid > :last-child:nth-child(3n+1) { grid-column: 3 / span 2; }
 }
 .cta .btn--light { border-color: var(--black); box-shadow: 0 4px 14px rgba(0,0,0,.12); }
 .geo-market .link-arrow { color: var(--gold-dark); font-weight: 700; }
@@ -1346,3 +1342,98 @@ a[href^="tel:"] { direction: ltr; unicode-bidi: isolate; display: inline-block; 
 .corridor-note__scope { color: var(--muted); font-size: .86rem !important; }
 .corridor-note .link-arrow { white-space: nowrap; }
 @media (max-width: 860px) { .corridor-note { grid-template-columns: 1fr; } }
+
+/* ===== Proofreading round II (Jan 2027) ===== */
+/* Hero quick-help card: darker glass, tighter rows, one-line subtitles */
+.hero__card { background: rgba(10,10,14,.62); backdrop-filter: blur(10px); padding: 24px; }
+.hero__card h2 { margin-bottom: 14px; }
+.help-link { padding: 11px 14px; margin-bottom: 9px; background: rgba(255,255,255,.06); }
+.help-link__icon { width: 38px; height: 38px; flex-shrink: 0; }
+.help-link > span:not(.help-link__icon) { min-width: 0; }
+.help-link small { display: block; color: #d0d0d6; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.help-link__arrow { color: var(--gold-light); flex-shrink: 0; }
+.hero__actions[hidden] { display: none; }
+/* Slider arrows readable over bright backgrounds */
+.slider-arrow { background: rgba(10,10,14,.55); border-color: rgba(255,255,255,.45); }
+/* Strip: no orphaned words */
+.strip__grid span { text-wrap: balance; }
+/* Rig Hub companion strip under the services grid */
+.rig-strip { display: flex; align-items: center; gap: 18px; margin-top: 22px; padding: 20px 24px; border: 1px solid rgba(201,162,39,.45); border-radius: 16px; background: linear-gradient(90deg, rgba(201,162,39,.14), rgba(201,162,39,.03)); color: #d8d8de; transition: border-color .2s, transform .2s; }
+.rig-strip:hover { border-color: var(--gold); transform: translateY(-2px); }
+.rig-strip .card__icon { margin: 0; flex-shrink: 0; }
+.rig-strip__body { flex: 1; }
+.rig-strip__body strong { color: var(--white); margin-inline-end: 6px; }
+.rig-strip .link-arrow { white-space: nowrap; }
+@media (max-width: 640px) { .rig-strip { flex-wrap: wrap; } }
+/* Candidate & employer form contrast */
+.form input::placeholder, .form textarea::placeholder { color: #6a6a73; opacity: 1; }
+.form-intro, .consent-box__note { color: #4a4a52; }
+.consent span { color: #2b2b31; }
+/* Map: stats grid, legend markers, core (field presence / project delivery) type */
+.geo-stats { display: grid; grid-template-columns: repeat(4, minmax(0, auto)); gap: 0; }
+.geo-stats > div { padding: 0 22px; border-inline-start: 1px solid rgba(255,255,255,.14); }
+.geo-stats > div:first-child { padding-inline-start: 0; border: 0; }
+.geo__legend { flex-wrap: wrap; }
+.geo__legend-item--hq i { background: #f6e3a1; box-shadow: 0 0 0 4px rgba(246,227,161,.28), 0 0 10px rgba(246,227,161,.7); }
+.geo__legend-item--office i { border-radius: 2px; background: var(--gold); box-shadow: none; }
+.geo__legend-item--core i { background: #e08a3c; box-shadow: 0 0 0 3px rgba(224,138,60,.22); }
+.geo__country--core .geo__shape { fill: rgba(224,138,60,.1); stroke: rgba(224,138,60,.55); }
+.geo__country--core .geo__cdots { stroke: rgba(240,165,95,.85); }
+.geo__route--core .geo__arc { stroke: rgba(224,138,60,.85); }
+.geo__pin--core .geo__dot { fill: #e08a3c; }
+.geo__pin--core .geo__ring { stroke: #e08a3c; }
+.geo__item--core .geo__item-role { color: #f0a55f; }
+.geo__pin--office .geo__dot { rx: .3; }
+/* Country cards: badge pinned top-right, 4 x 4 grid on desktop */
+.geo-market { padding-top: 54px; }
+.geo-market__badge { position: absolute; top: 18px; inset-inline-end: 18px; margin: 0; white-space: nowrap; }
+.geo-market--core { border-top-color: #e08a3c; }
+.geo-market--core .geo-market__badge { background: rgba(224,138,60,.14); color: #a85a16; }
+.geo-market__info { margin: 0; padding: 12px 14px; border-radius: 12px; background: #faf8f2; border: 1px solid var(--line); font-size: .86rem; display: grid; gap: 4px; }
+.geo-market__info div { display: flex; gap: 6px; flex-wrap: wrap; }
+.geo-market__info dt { font-weight: 700; color: var(--ink); }
+.geo-market__info dd { margin: 0; color: #3d3d44; }
+.geo-market__info a { color: var(--gold-dark); }
+@media (min-width: 1200px) {
+    .geo-markets__grid { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px; }
+    .geo-market { padding-inline: 20px; padding-bottom: 22px; }
+}
+/* Yellow banner with three actions and a candidate link */
+.cta__side { display: flex; flex-direction: column; gap: 12px; align-items: flex-start; }
+.btn--outline-dark { background: transparent; color: var(--black); border: 2px solid var(--black); }
+.btn--outline-dark:hover { background: var(--black); color: var(--white); }
+.cta__sub-link { display: inline-flex; align-items: center; gap: 6px; font-weight: 600; color: var(--black); text-decoration: underline; text-underline-offset: 3px; }
+.cta__sub-link .icon { width: 16px; height: 16px; }
+/* Training pages */
+.compare { align-items: stretch; }
+.compare--even { grid-template-columns: 1fr 1fr; }
+@media (max-width: 860px) { .compare--even { grid-template-columns: 1fr; } }
+.compare__sub { margin: 18px 0 6px; font-size: .95rem; }
+.ticks li, .why li span { color: #2b2b31; }
+.ticks .icon, .why .icon { color: var(--gold-dark); }
+.note { color: #55555e; }
+.section--muted .eyebrow, .section:not(.section--dark):not(.page-hero) .eyebrow { color: #9a7a12; }
+.alliance__divider { display: block; width: 46px; height: 2px; background: var(--gold); margin: 4px 0; }
+.alliance__summary { color: #cfcfd6; font-size: .85rem; margin-top: 10px; max-width: 200px; }
+.role__note a { color: var(--gold-dark); font-weight: 600; }
+.syllabus { list-style: none; margin: 0 0 26px; padding: 0; display: grid; gap: 10px; }
+.syllabus li { display: flex; gap: 10px; align-items: flex-start; color: #e4e4ea; }
+.syllabus .icon { color: var(--gold); flex-shrink: 0; margin-top: 3px; }
+.delivery-note { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 18px; padding: 22px 24px; border: 1px solid rgba(201,162,39,.4); border-radius: 16px; background: rgba(201,162,39,.07); }
+.delivery-note p { margin: 0; color: #e4e4ea; max-width: 640px; }
+.delivery-note__actions { display: flex; gap: 12px; flex-wrap: wrap; }
+.split--stretch { align-items: stretch; }
+/* Services: contrast on pillar lines, buttons, labels */
+.svc-pillar__head small { color: #3d3d44; }
+.svc__actions .btn--gold { color: #111; font-weight: 700; }
+.svc__actions .btn--outline { color: var(--ink); border-color: var(--ink); font-weight: 600; }
+.svc-detail__list .icon, .svc__chips .icon { color: var(--gold-dark); }
+.svc-defs a { color: var(--gold-dark); text-decoration: underline; }
+/* Navigation dropdown contrast */
+.dropdown a { color: #1c1c21; font-weight: 500; }
+/* Alliance capability cards: equal heights and icons */
+.xa-caps .card { height: 100%; }
+.xa-icon { display: inline-grid; place-items: center; width: 38px; height: 38px; border-radius: 10px; margin-bottom: 14px; background: rgba(201,162,39,.14); color: var(--gold); }
+/* keep one-line hero-card text from widening the hero grid on phones */
+.hero__inner > * { min-width: 0; }
+@media (max-width: 860px) { .hero__inner { grid-template-columns: minmax(0, 1fr); } }

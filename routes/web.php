@@ -22,6 +22,9 @@ Route::view('/manpower-recruitment', 'pages.manpower', ['site' => config('blackg
 Route::view('/training/asp-csp-exam-preparation', 'pages.asp-csp', ['site' => config('blackgold')])
     ->name('training.asp-csp');
 
+Route::view('/training/pmp-exam-preparation', 'pages.pmp', ['site' => config('blackgold')])
+    ->name('training.pmp');
+
 // Keep the old WordPress address working for Google and existing links.
 Route::permanentRedirect(
     '/associate-safety-professional-asp-and-certified-safety-professional-csp-exam-preparation',
